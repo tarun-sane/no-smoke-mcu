@@ -1,0 +1,12 @@
+# Example: L298N Dual Motor Driver on ESP32 (Robotics)
+
+**Target Board & Framework:** ESP32 (3.3V Logic) | Arduino C++
+
+## Pinout & Electrical Safety Audit
+
+| L298N Pin | ESP32 / Power Pin | Safety & Logic Notes |
+| :--- | :--- | :--- |
+| 12V / VMS | External 7.4V–12V Battery | ⚠️ **Never power motors from the ESP32 5V/3.3V pins**—motor inductive spikes will brown-out or destroy the board. |
+| GND | Common GND (Battery + ESP32) | ✅ **Mandatory:** Connect battery GND and ESP32 GND together or PWM signals will float unpredictably. |
+| ENA (PWM Speed) | GPIO 25 | Safe LEDC PWM output pin. |
+| IN1 / IN2 | GPIO 26 / GPIO 27 | Avoids strapping pins (`GPIO 0, 2, 12, 15`) so wheels don't twitch or cause boot loops on reset. |
