@@ -49,4 +49,4 @@ curl -sL https://githubusercontent.com -o .cursorrules
 Created by **Taruntej** ([@_Taruntej](https://x.com)).  
 Licensed under **Creative Commons Attribution 4.0 International (CC BY 4.0)**.
 
-You are free to use, modify, and share this prompt in personal or commercial projects—**please keep the attribution header and credit `@_Taruntej` / link back to [tarun-sane/no-smoke-mcu](https://github.com).**
+You are free to use, modify, and share this prompt in personal or commercial projects—**please keep the attribution header and credit `@_Taruntej` / link back to [tarun-sane/no-smoke-mcu](https://github.com/tarun-sane/no-smoke-mcu).**
