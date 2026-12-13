@@ -27,7 +27,7 @@ Vibe-coding web apps is fast—until you try it on physical hardware. Ask a defa
 ### Option 1: One-Line Terminal Install (Cursor / Windsurf)
 Run this in your project root to drop `no-smoke-mcu` straight into `.cursorrules`:
 ```bash
-curl -sL https://githubusercontent.com -o .cursorrules
+curl -sL https://raw.githubusercontent.com/tarun-sane/no-smoke-mcu/refs/heads/main/SKILL.md -o .cursorrules
 ```
 
 ### Option 2: Manual Setup (Any AI Tool)
