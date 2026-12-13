@@ -1,2 +1,52 @@
-# no-smoke-mcu
-Stop AI from frying your ESP32/Arduino. ⚡ An open-source, anti-hallucination embedded &amp; electronics skill prompt (SKILL.md) built for vibe-coders, makers, robotics hackers, and hardware builders.
+# ⚡ no-smoke-mcu
+
+**Stop AI from frying your ESP32/Arduino. ⚡ An open-source, anti-hallucination embedded & electronics skill prompt (`SKILL.md`) built for vibe-coders, makers, robotics hackers, and hardware builders.**
+
+[![License: CC BY 4.0](https://shields.io)](https://creativecommons.org)
+[![Created by Taruntej](https://shields.io)](https://x.com)
+
+Vibe-coding web apps is fast—until you try it on physical hardware. Ask a default LLM to wire an ESP32 and it will happily assign boot-loop strapping pins, feed 5V signals into 3.3V GPIOs, or break your Bluetooth JSON payloads.
+
+**`no-smoke-mcu`** (`SKILL.md`) forces Cursor, Claude, Gemini, and ChatGPT to run strict hardware engineering guardrails *before* writing a single line of firmware.
+
+---
+
+## ⚡ Before vs. After `no-smoke-mcu`
+
+| Scenario | ❌ Default LLM Output | ✅ With `no-smoke-mcu` (`SKILL.md`) |
+| :--- | :--- | :--- |
+| **Analog Sensor + Wi-Fi** | Assigns **GPIO 4 or GPIO 15 (ADC2)** — silently fails as soon as Wi-Fi turns on. | Flags the **ADC2/Wi-Fi conflict** and assigns **GPIO 34 (ADC1)** instead. |
+| **5V Ultrasonic Sensor on ESP32** | Wires Echo pin directly to 3.3V GPIO — risks letting the magic smoke out. | Adds a **1kΩ / 2kΩ voltage divider warning** in the Pinout Table first. |
+| **Firmware ↔ Mobile/Web App** | Changes C++ BLE/Serial struct without updating your React Native / Web JSON parser. | Outputs a **locked Hardware ↔ Software JSON Contract** so both stay synced. |
+| **Existing Firmware Edits** | Rewrites your entire `.ino` / `.cpp` file and accidentally deletes working pin setups. | Outputs **only minimal modified functions** and preserves working logic. |
+
+---
+
+## 🚀 Quick Install (30 Seconds)
+
+### Option 1: One-Line Terminal Install (Cursor / Windsurf)
+Run this in your project root to drop `no-smoke-mcu` straight into `.cursorrules`:
+```bash
+curl -sL https://githubusercontent.com -o .cursorrules
+```
+
+### Option 2: Manual Setup (Any AI Tool)
+1. Copy the contents of [`SKILL.md`](./SKILL.md).
+2. Paste it into:
+   - **Cursor / Windsurf:** `.cursorrules` or `.windsurfrules` in your project root.
+   - **Claude Projects / Gemini Gems:** **Custom Instructions**.
+   - **ChatGPT / Claude Web:** Paste at the start of your hardware build chat.
+
+---
+
+## 🗺️ Roadmap
+- [x] **v1.0 (Live):** `SKILL.md` — Anti-hallucination GPIO, voltage, memory, and firmware-to-app contract guardrails.
+- [ ] **v2.0 (In Testing):** `serial-bridge-mcp` — A lightweight Python MCP server that connects USB serial ports directly to AI agents for live crash-log debugging without hanging terminals. **⭐ Star this repo to get notified when v2.0 drops!**
+
+---
+
+## 📜 License & Attribution
+Created by **Taruntej** ([@_Taruntej](https://x.com)).  
+Licensed under **Creative Commons Attribution 4.0 International (CC BY 4.0)**.
+
+You are free to use, modify, and share this prompt in personal or commercial projects—**please keep the attribution header and credit `@_Taruntej` / link back to [tarun-sane/no-smoke-mcu](https://github.com).**
