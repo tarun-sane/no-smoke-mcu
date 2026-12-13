@@ -2,8 +2,9 @@
 
 **Stop AI from frying your ESP32/Arduino. ⚡ An open-source, anti-hallucination embedded & electronics skill prompt (`SKILL.md`) built for vibe-coders, makers, robotics hackers, and hardware builders.**
 
-[![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey.svg )](https://creativecommons.org)
- [![Created by Taruntej] (https://img.shields.io/badge/Built_by-Taruntej-blue.svg 3 )](https://x.com/@_taruntej)
+[![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey.svg)](https://creativecommons.org) 
+[![Created by Taruntej](https://img.shields.io/badge/Built_by-Taruntej-blue.svg)](https://x.com/@_taruntej)
+
 
 
 Vibe-coding web apps is fast—until you try it on physical hardware. Ask a default LLM to wire an ESP32 and it will happily assign boot-loop strapping pins, feed 5V signals into 3.3V GPIOs, or break your Bluetooth JSON payloads.
