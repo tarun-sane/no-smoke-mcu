@@ -3,7 +3,7 @@
 **Stop AI from frying your ESP32/Arduino. ⚡ An open-source, anti-hallucination embedded & electronics skill prompt (`SKILL.md`) built for vibe-coders, makers, robotics hackers, and hardware builders.**
 
 [![License: CC BY 4.0](https://shields.io)](https://creativecommons.org)
-[![Created by Taruntej](https://shields.io)](https://x.com)
+[![Created by Taruntej](https://shields.io)](https://x.com/@_taruntej)
 
 Vibe-coding web apps is fast—until you try it on physical hardware. Ask a default LLM to wire an ESP32 and it will happily assign boot-loop strapping pins, feed 5V signals into 3.3V GPIOs, or break your Bluetooth JSON payloads.
 
@@ -46,7 +46,7 @@ curl -sL https://githubusercontent.com -o .cursorrules
 ---
 
 ## 📜 License & Attribution
-Created by **Taruntej** ([@_Taruntej](https://x.com)).  
+Created by **Taruntej** ([@_Taruntej](https://x.com/@_taruntej)).  
 Licensed under **Creative Commons Attribution 4.0 International (CC BY 4.0)**.
 
 You are free to use, modify, and share this prompt in personal or commercial projects—**please keep the attribution header and credit `@_Taruntej` / link back to [tarun-sane/no-smoke-mcu](https://github.com/tarun-sane/no-smoke-mcu).**
