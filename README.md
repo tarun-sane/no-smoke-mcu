@@ -66,7 +66,7 @@ curl -sL https://raw.githubusercontent.com/tarun-sane/no-smoke-mcu/refs/heads/ma
 
 ---
       
-##⭐ Star this repo to get notified when v2.0 drops!**
+## ⭐ Star this repo to get notified when v2.0 drops!
 
 ---
 
