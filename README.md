@@ -55,12 +55,18 @@ curl -sL https://raw.githubusercontent.com/tarun-sane/no-smoke-mcu/refs/heads/ma
 
 ---
 
-## 🗺️ Roadmap
+## 🗺 Roadmap
+
 - [x] **v1.0 (Live):** `SKILL.md` — Anti-hallucination GPIO, voltage, memory, and firmware-to-app contract guardrails.
-- [x] **v1.2 (Live):** `umel` —
-- [x] **v1.5 (Live):** `examples/` — 
-- [X] **v1.9 (Live):** `boards/` — 
-- [ ] **v2.0 (In Testing):** `serial-bridge-mcp` — A lightweight Python MCP server that connects USB serial ports directly to AI agents for live crash-log debugging without hanging terminals. **⭐ Star this repo to get notified when v2.0 drops!**
+- [x] **v1.2 (Live):** **[Umel (`umel.vercel.app`)](https://vercel.app)** — 8-tool local-first Swiss browser workbench for pin-drift diffing, pinout X-ray, power budgets & WebSerial crash decoding.
+- [x] **v1.5 (Live):** **[`examples/`](examples/)** — Verified pinout tables, level-shifter audits, and locked JSON contracts across sensors, motors, rockets, drones, and robotics.
+- [x] **v1.9 (Live):** **[`boards/`](boards/README.md)** — Dedicated silicon safety rulebooks across 10 microcontroller architectures (`ESP32`, `S3`, `C3`, `C6`, `ESP8266`, `RP2040`, `STM32`, `Uno R3`, `nRF52840`, `Teensy 4`).
+- [ ] **v2.0 (coming):** **[`mcp-server/`](mcp-server/README.md)** (`serial-bridge-mcp`) — 7-tool Python MCP server connecting USB serial ports directly to AI agents for bounded live crash-log debugging (`15s / 8KB`) without hanging terminals.
+
+
+---
+      
+##⭐ Star this repo to get notified when v2.0 drops!**
 
 ---
 
