@@ -4,7 +4,7 @@ Board-specific pinout locks, boot-strapping traps, voltage limits, and current b
 
 | Architecture | Rulebook | Logic Level | Key Traps Guarded |
 | :--- | :--- | :--- | :--- |
-| **ESP32-WROOM-32** | [`../SKILL.md`](../SKILL.md) | `3.3V` | `GPIO 6–11` Flash, `GPIO 0/2/12/15` Strapping, `ADC2` Wi-Fi Conflict |
+| **ESP32-WROOM-32** | [`esp32-wroom-32.md`](esp32-wroom-32.md) | `3.3V` | `GPIO 6–11` Flash, `GPIO 0/2/12/15` Strapping, `ADC2` Wi-Fi Conflict |
 | **ESP32-S3** | [`esp32-s3.md`](esp32-s3.md) | `3.3V` | `GPIO 19/20` Native USB, `GPIO 33–37` Octal PSRAM Lock, `GPIO 45/46` |
 | **ESP32-C3** | [`esp32-c3.md`](esp32-c3.md) | `3.3V` | `GPIO 18/19` Native USB, `GPIO 2/8/9` Strapping, `ADC2` Avoidance |
 | **ESP32-C6** | [`esp32-c6.md`](esp32-c6.md) | `3.3V` | `GPIO 12/13` USB, `GPIO 8/9/15` Strapping, `GPIO 0–7` LP Core |
