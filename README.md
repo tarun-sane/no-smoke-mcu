@@ -16,6 +16,11 @@ Vibe-coding web apps is fast—until you try it on physical hardware. Ask a defa
 **`no-smoke-mcu`** (`SKILL.md`) forces Cursor, Claude, Gemini, and ChatGPT to run strict hardware engineering guardrails *before* writing a single line of firmware.
 
 ---
+ <h1>umel</h1>
+ 
+<img width="1470" height="956" alt="Screenshot 2026-12-14 at 3 01 51 PM" src="https://github.com/user-attachments/assets/f64f8ce2-13d9-4432-846e-c9c566784fcd" />
+
+---
 
 ## ⚡ Before vs. After `no-smoke-mcu`
 
