@@ -1,11 +1,55 @@
-# 🔌 serial-bridge-mcp (`v2.0` — Coming Soon 🚀)
+# 🔌 serial-bridge-mcp (`no-smoke-mcu` v2.0)
 
-**Give Cursor, Claude, and Windsurf live eyes on your physical ESP32/Arduino—without hanging terminals or locking your USB port.**
+[![License: CC BY 4.0](https://shields.io)](https://creativecommons.org)
+[![Created by Tarun Tej VS](https://shields.io)](https://x.com/@_taruntej)
 
-### What It Will Do
-- 🔍 **Auto-detect** connected ESP32 / Arduino USB ports automatically
-- 📟 **Read live serial logs & boot traces** in bounded windows (and close the port immediately so flashing never fails)
-- ⚡ **Reset, compile & flash firmware** straight from your AI chat
-- 🛠 **Decode `Guru Meditation` crashes** into plain-English fixes
+A **9-tool** closed-loop Python **Model Context Protocol (MCP)** server (`MCPServer` / Python SDK v2) that gives AI coding agents (**Google Antigravity, Void IDE, Cursor, Claude Desktop, Windsurf**) safe, non-blocking USB access to physical microcontrollers (`ESP32`, `ESP32-S3`, `ESP32-C3`, `RP2040`, `STM32`, `Arduino`, `Teensy`)—with built-in pre-flash silicon pin auditing.
 
-**⭐ Star [`no-smoke-mcu`](https://github.com/tarun-sane/no-smoke-mcu) to get notified as soon as `v2.0` drops!**
+## 🛠 Included 9 Hardware Tools
+1. `list_serial_ports()` — Auto-detects active USB-UART ports (`/dev/cu.usbserial-*`, `/dev/cu.usbmodem*`, `COM*`).
+2. `pre_flash_pin_audit(project_dir)` — Scans `.ino` / `.cpp` files for `GPIO 6–11` flash collisions, `GPIO 0/2/12/15` strapping traps, input-only `OUTPUT` bugs, and `ADC2` + Wi-Fi conflicts.
+3. `read_serial_monitor(port, baudrate, duration_sec)` — Bounded log capture (`max 15s / 8KB`) with immediate port release.
+4. `reset_and_capture_boot(port, baudrate)` — Toggles `DTR`/`RTS` lines to catch early ROM bootloader loops.
+5. `send_serial_command(port, command, baudrate)` — Sends CLI, AT, or JSON commands and returns immediate replies.
+6. `watch_until_pattern(port, regex_pattern, baudrate)` — Streams serial output until a target regex matches or times out.
+7. `validate_serial_json_stream(port, expected_keys, baudrate)` — Verifies live firmware telemetry against your locked JSON contract.
+8. `compile_and_flash(port, project_dir, fqbn)` — Runs `pre_flash_pin_audit`, compiles & uploads via PlatformIO or `arduino-cli`, and captures boot logs.
+9. `decode_esp32_crash(log_text)` — Translates `Guru Meditation Error` panics into plain-English fixes offline.
+
+## 🚀 60-Second Setup (Python 3.10+)
+
+### 1. Create Virtual Environment & Install Dependencies
+```bash
+cd mcp-server
+python3 -m venv .venv
+source .venv/bin/activate   # Windows: .venv\Scripts\activate
+pip install -r requirements.txt
+```
+
+### 2. Add to Your AI Client (`mcp_config.json` / `claude_desktop_config.json`)
+Use this standard config for **Google Antigravity** (`~/.gemini/config/mcp_config.json`), **Cursor** (`~/.cursor/mcp.json`), or **Claude Desktop**:
+```json
+{
+  "mcpServers": {
+    "serial-bridge": {
+      "command": "/ABSOLUTE/PATH/TO/no-smoke-mcu/mcp-server/.venv/bin/python",
+      "args": ["/ABSOLUTE/PATH/TO/no-smoke-mcu/mcp-server/server.py"]
+    }
+  }
+}
+```
+
+For **Void IDE / VS Code** (`settings.json`), place it under `"mcp": { "servers": { ... } }`:
+```json
+{
+  "mcp": {
+    "servers": {
+      "serial-bridge": {
+        "command": "/ABSOLUTE/PATH/TO/no-smoke-mcu/mcp-server/.venv/bin/python",
+        "args": ["/ABSOLUTE/PATH/TO/no-smoke-mcu/mcp-server/server.py"]
+      }
+    }
+  }
+}
+```
+
