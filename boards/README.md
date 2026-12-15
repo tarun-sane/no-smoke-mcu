@@ -14,3 +14,5 @@ Board-specific pinout locks, boot-strapping traps, voltage limits, and current b
 | **Arduino Uno R3** | [`arduino-uno-r3.md`](arduino-uno-r3.md) | `5.0V` | `5V -> 3.3V` Sensor Burnout, `D0/D1` UART Clash, `2KB` SRAM `F()` Macro |
 | **Nordic nRF52840** | [`nrf52840.md`](nrf52840.md) | `3.3V` | `0.5mA` Default Drive, `P1.xx` RF Interference Guard, `SAADC` Gain |
 | **Teensy 4.0 / 4.1** | [`teensy-4.md`](teensy-4.md) | `3.3V` | Zero `5V` Tolerance on `i.MX RT1062`, `4mA` Pin Drive, `3.3V` CAN-FD |
+| **ESP32-H2** | RISC-V Thread / Zigbee / BLE (`3.3V`) | **Zero Wi-Fi radio** guardrail, `GPIO 2/8/9/25` strapping, `GPIO 26/27` USB | [`esp32-h2.md`](esp32-h2.md) |
+| **ESP32-P4** | Dual RISC-V @ 400MHz (`3.3V`) | **No native Wi-Fi/BLE** (`esp_hosted` SDIO), MIPI-CSI/DSI lanes, PSRAM cache sync | [`esp32-p4.md`](esp32-p4.md) |
