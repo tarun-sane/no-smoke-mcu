@@ -6,17 +6,16 @@
 [![Created by Taruntej](https://img.shields.io/badge/Built_by-Taruntej-blue.svg)](https://x.com/@_taruntej)
 
 
-> 🌐 **Interactive Web Workbench:** Try **[Umel (`umel.vercel.app`)](https://umel.vercel.app)** — a zero-API, local-first Swiss hardware suite to visually audit GPIO pin-drift, board pinouts, rail power budgets, I2C collisions, and live WebSerial crashes in 1 click!
-
-
-
 
 Vibe-coding web apps is fast—until you try it on physical hardware. Ask a default LLM to wire an ESP32 and it will happily assign boot-loop strapping pins, feed 5V signals into 3.3V GPIOs, or break your Bluetooth JSON payloads.
 
 **`no-smoke-mcu`** (`SKILL.md`) forces Cursor, Claude, Gemini, and ChatGPT to run strict hardware engineering guardrails *before* writing a single line of firmware.
 
 ---
+ 
  <h1>umel</h1>
+
+> 🌐 **Interactive Web Workbench:** Try **[Umel (`umel.vercel.app`)](https://umel.vercel.app)** — a zero-API, local-first Swiss hardware suite to visually audit GPIO pin-drift, board pinouts, rail power budgets, I2C collisions, and live WebSerial crashes in 1 click!
  
 <img width="1470" height="956" alt="Screenshot 2026-12-14 at 3 01 51 PM" src="https://github.com/user-attachments/assets/f64f8ce2-13d9-4432-846e-c9c566784fcd" />
 
