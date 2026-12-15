@@ -1,1 +1,3 @@
-ohm
+mcp>=2.0.0
+pyserial>=3.5
+
