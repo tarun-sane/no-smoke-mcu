@@ -1,7 +1,9 @@
 # 🔌 serial-bridge-mcp (`no-smoke-mcu` v2.0)
 
-[![License: CC BY 4.0](https://shields.io)](https://creativecommons.org)
-[![Created by Tarun Tej VS](https://shields.io)](https://x.com/@_taruntej)
+[![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey.svg)](https://creativecommons.org) 
+[![Created by Taruntej](https://img.shields.io/badge/Built_by-Taruntej-blue.svg)](https://x.com/@_taruntej)
+
+
 
 A **9-tool** closed-loop Python **Model Context Protocol (MCP)** server (`MCPServer` / Python SDK v2) that gives AI coding agents (**Google Antigravity, Void IDE, Cursor, Claude Desktop, Windsurf**) safe, non-blocking USB access to physical microcontrollers (`ESP32`, `ESP32-S3`, `ESP32-C3`, `RP2040`, `STM32`, `Arduino`, `Teensy`)—with built-in pre-flash silicon pin auditing.
 
