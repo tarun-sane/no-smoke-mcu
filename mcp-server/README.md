@@ -2,6 +2,7 @@
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey.svg)](https://creativecommons.org) 
 [![Created by Taruntej](https://img.shields.io/badge/Built_by-Taruntej-blue.svg)](https://x.com/@_taruntej)
+[![MCP SDK v2](https://img.shields.io/badge/MCP_SDK-V2-green.svg)]([[https://github.com/tarun-sane/no-smoke-mcu/blob/main/mcp-server/server.py])
 
 
 
