@@ -53,7 +53,7 @@ curl -sL https://raw.githubusercontent.com/tarun-sane/no-smoke-mcu/refs/heads/ma
 
 - **[`SKILL.md`](SKILL.md):** Core anti-hallucination prompt rules for logic levels, strapping pins, memory limits, and locked firmware-to-app JSON contracts.
 - **[`boards/`](boards/README.md):** Dedicated silicon safety rulebooks across 10 boards (`ESP32-WROOM-32`, `ESP32-S3`, `ESP32-C3`, `ESP32-C6`, `ESP8266`, `RP2040`, `STM32F103`, `Arduino Uno R3`, `nRF52840`, and `Teensy 4.0/4.1`).
-- **[`mcp-server/`](mcp-server/README.md):** 7-tool Python MCP server (`serial-bridge-mcp`) with hard time and byte caps (`15s` / `8KB`) so serial ports never lock up.
+- **[`mcp-server/`](mcp-server/README.md):** 9-tool Python MCP server (`serial-bridge-mcp`) with hard time and byte caps (`15s` / `8KB`) so serial ports never lock up.
 - **[`examples/`](examples/):** Verified pinout tables, level-shifter audits, and JSON contracts covering sensors, motors, displays, rockets, drones, and robotics.
 
 
