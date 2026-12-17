@@ -1,14 +1,13 @@
 cff-version: 1.2.0
-message: "If you use this software or its silicon safety rulebooks, please cite it as below."
-authors:
-  - family-names: "V.S"
-    given-names: "Tarun Tej"
-    alias: "_Taruntej"
+message: "If you use no-smoke-mcu or serial-bridge-mcp in your hardware builds, research, or AI tooling, please cite it using these metadata."
+type: software
 title: "no-smoke-mcu: Anti-Hallucination Embedded & Electronics Guardrails and Serial MCP Server"
-version: 2.0.0
-date-released: 2026-12-15
-url: "https://github.com"
-repository-code: "https://github.com"
+authors:
+  - family-names: "Pabbinedi"
+    given-names: "Tarun Tej V.S"
+    alias: "tarun-sane"
+    website: "https://github.com/"
+repository-code: "https://github.com/tarun-sane/no-smoke-mcu"
 keywords:
   - ai-agents
   - arduino
