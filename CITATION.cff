@@ -8,6 +8,7 @@ title: "no-smoke-mcu: Anti-Hallucination Embedded & Electronics Guardrails and S
 version: 2.0.0
 date-released: 2026-12-15
 url: "https://github.com"
+repository-code: "https://github.com"
 keywords:
   - ai-agents
   - arduino
