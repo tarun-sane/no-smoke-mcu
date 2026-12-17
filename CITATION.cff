@@ -1,14 +1,33 @@
 cff-version: 1.2.0
-message: "If you use this software, please cite it as below."
+message: "If you use this software or its silicon safety rulebooks, please cite it as below."
 authors:
-- family-names: "YOUR_NAME_HERE"
-  given-names: "YOUR_NAME_HERE"
-  orcid: "https://orcid.org/0000-0000-0000-0000"
-- family-names: "Lisa"
-  given-names: "Mona"
-  orcid: "https://orcid.org/0000-0000-0000-0000"
-title: "no-smoke-mcu"
-version: 1.0.0
-doi: 10.5281/zenodo.1234
-date-released: 2026-12-17
-url: "https://github.com/tarun-sane/no-smoke-mcu"
+  - family-names: "V.S"
+    given-names: "Tarun Tej"
+    alias: "_Taruntej"
+title: "no-smoke-mcu: Anti-Hallucination Embedded & Electronics Guardrails and Serial MCP Server"
+version: 2.0.0
+date-released: 2026-12-15
+url: "https://github.com"
+keywords:
+  - ai-agents
+  - arduino
+  - cursorrules
+  - electronics
+  - embedded-systems
+  - esp32
+  - hardware
+  - hardware-design
+  - mcp
+  - mcp-server
+  - mcp-tools
+  - prompt-engineering
+  - robotics
+  - vibe-coding
+  - rp2040
+  - stm32
+  - nrf52840
+  - teensy
+  - serial-bridge-mcp
+license:
+  - CC-BY-4.0
+  - Apache-2.0
