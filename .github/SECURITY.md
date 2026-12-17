@@ -21,7 +21,7 @@ I especially welcome security reports regarding:
 
 Instead, report them privately using one of the following methods:
 1. **GitHub Private Vulnerability Reporting:** Navigate to the **Security** tab of this repository and click **"Report a vulnerability"**.
-2. **Direct Message:** Reach out directly to me (**Taruntej / `@_Taruntej`**).
+2. **Direct Message:** Reach out directly to me (**Taruntej / `x.com/@_Taruntej`**).
 
 ### What to Include
 To help me triage the issue quickly, please include:
