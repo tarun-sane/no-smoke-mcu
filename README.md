@@ -3,6 +3,7 @@
 **Stop AI from frying your ESP32/Arduino. ⚡ An open-source, anti-hallucination embedded & electronics skill prompt (`SKILL.md`) built for vibe-coders, makers, robotics hackers, and hardware builders.**
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey.svg)](https://creativecommons.org) 
+[![License: Apache 2.0](https://imgshields.io/badge/License-Apache_2.0-lightgrey.svg)](LICENSE-APACHE)
 [![Created by Taruntej](https://img.shields.io/badge/Built_by-Taruntej-blue.svg)](https://x.com/@_taruntej)
 
 
@@ -79,3 +80,16 @@ Created by **Taruntej** ([@_Taruntej](https://x.com/@_taruntej)).
 Licensed under **Creative Commons Attribution 4.0 International (CC BY 4.0)**.
 
 You are free to use, modify, and share this prompt in personal or commercial projects—**please keep the attribution header and credit `@_Taruntej` / link back to [tarun-sane/no-smoke-mcu](https://github.com/tarun-sane/no-smoke-mcu).**
+
+---
+
+## 📜 License & Attribution
+
+Created by **Tarun Tej V.S** ([@_Taruntej](https://x.com/@_taruntej)).
+
+This repository uses a dual-license split so both hardware rulebooks and executable code remain easy to adopt with clear attribution:
+
+* **Prompts, Board Rulebooks & Examples (`SKILL.md`, `boards/`, `examples/`):** Licensed under **Creative Commons Attribution 4.0 International (`CC-BY-4.0`)** — see [`LICENSE`](LICENSE). Please keep the attribution header and credit [@_Taruntej](https://x.com/@_taruntej) / link back to [`tarun-sane/no-smoke-mcu`](https://github.com/tarun-sane/no-smoke-mcu).
+* **Software & MCP Server (`mcp-server/` and source code):** Licensed under the **Apache License 2.0 (`Apache-2.0`)** — see [`LICENSE-APACHE`](LICENSE-APACHE) and [`NOTICE`](NOTICE).
+
+
