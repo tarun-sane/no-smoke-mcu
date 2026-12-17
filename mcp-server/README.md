@@ -3,7 +3,7 @@
 
 [![License: Apache 2.0](https://img.shields.io/badge/License-Apache_2.0-lightgrey.svg)](../LICENSE-APACHE)
 [![Created by Taruntej](https://img.shields.io/badge/Built_by-Taruntej-blue.svg)](https://x.com/@_taruntej)
-[![MCP SDK v2](https://img.shields.io/badge/MCP_SDK-V2-green.svg)]([[https://github.com/tarun-sane/no-smoke-mcu/blob/main/mcp-server/server.py])
+[![MCP SDK v2](https://img.shields.io/badge/MCP_SDK-V2-green.svg)](server.py)
 
 
 
