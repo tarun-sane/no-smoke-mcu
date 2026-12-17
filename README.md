@@ -76,14 +76,6 @@ curl -sL https://raw.githubusercontent.com/tarun-sane/no-smoke-mcu/refs/heads/ma
 ---
 
 ## 📜 License & Attribution
-Created by **Taruntej** ([@_Taruntej](https://x.com/@_taruntej)).  
-Licensed under **Creative Commons Attribution 4.0 International (CC BY 4.0)**.
-
-You are free to use, modify, and share this prompt in personal or commercial projects—**please keep the attribution header and credit `@_Taruntej` / link back to [tarun-sane/no-smoke-mcu](https://github.com/tarun-sane/no-smoke-mcu).**
-
----
-
-## 📜 License & Attribution
 
 Created by **Tarun Tej V.S** ([@_Taruntej](https://x.com/@_taruntej)).
 
