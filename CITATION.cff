@@ -1,20 +1,14 @@
 cff-version: 1.2.0
-message: "If you use no-smoke-mcu or serial-bridge-mcp in your hardware builds, research, or AI tooling, please cite it using these metadata."
-title: "no-smoke-mcu: Anti-Hallucination Embedded & Electronics Guardrails and Serial MCP Server"
+message: "If you use this software, please cite it as below."
 authors:
-name: "Tarun Tej V.S"
-alias: "_Taruntej"
+- family-names: "YOUR_NAME_HERE"
+  given-names: "YOUR_NAME_HERE"
+  orcid: "https://orcid.org/0000-0000-0000-0000"
+- family-names: "Lisa"
+  given-names: "Mona"
+  orcid: "https://orcid.org/0000-0000-0000-0000"
+title: "no-smoke-mcu"
+version: 1.0.0
+doi: 10.5281/zenodo.1234
+date-released: 2026-12-17
 url: "https://github.com/tarun-sane/no-smoke-mcu"
-repository-code: "https://github.com/tarun-sane/no-smoke-mcu"
-keywords:
-embedded-systems
-esp32
-arduino
-mcp-server
-ai-agents
-hardware-safety
-prompt-engineering
-license:
-CC-BY-4.0
-Apache-2.0
-
