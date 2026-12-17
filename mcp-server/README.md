@@ -1,6 +1,7 @@
 # 🔌 serial-bridge-mcp (`no-smoke-mcu` v2.0)
 
-[![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey.svg)](https://creativecommons.org) 
+
+[![License: Apache 2.0](https://img.shields.io/badge/License-Apache_2.0-lightgrey.svg)](../LICENSE-APACHE)
 [![Created by Taruntej](https://img.shields.io/badge/Built_by-Taruntej-blue.svg)](https://x.com/@_taruntej)
 [![MCP SDK v2](https://img.shields.io/badge/MCP_SDK-V2-green.svg)]([[https://github.com/tarun-sane/no-smoke-mcu/blob/main/mcp-server/server.py])
 
@@ -55,4 +56,14 @@ For **Void IDE / VS Code** (`settings.json`), place it under `"mcp": { "servers"
   }
 }
 ```
+
+---
+
+## 📜 License & Attribution
+
+Created by **Tarun Tej V.S** ([@_Taruntej](https://x.com)).
+
+`serial-bridge-mcp` (`mcp-server/`) is licensed under the **Apache License 2.0 (`Apache-2.0`)** — see the root [`LICENSE-APACHE`](../LICENSE-APACHE) and [`NOTICE`](../NOTICE) files for full terms and attribution requirements.
+
+*(Note: Hardware prompt guardrails and board rulebooks in the parent [`no-smoke-mcu`](https://github.com) repository are licensed separately under [`CC-BY-4.0`](../LICENSE).)*
 
