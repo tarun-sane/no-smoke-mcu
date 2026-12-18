@@ -27,12 +27,6 @@ When raw serial logs or any of the 9 `serial-bridge-mcp` tools are available:
 - **Pre-Flash & Bounded Capture:** Audit pin assignments before flashing, and use bounded `DTR`/`RTS` reset capture (`15s` / `8KB` limits) plus live JSON stream checks so host terminals never hang.
 - **Root-Cause Diagnosis First:** Quote the exact serial fault line (or decode crash backtraces offline), explain the physical or firmware cause in one sentence, and give a minimal targeted fix.
 
-## 4. Output Rules
-- Output a concise **Pinout & Wiring Table** (including voltage/resistor warnings) before any code block.
-- Never rewrite working sections of existing firmware unless requested—show only the exact modified functions or diff blocks.
-
---- 
-
 ## 3. Hardware-to-Software Bridge Contract
 Whenever firmware communicates with a companion web, desktop, or mobile app (BLE, Wi-Fi/WebSockets, UART Serial):
 - **Single Source of Truth & Units:** Output a matching JSON or binary byte-packet schema table (specifying exact field names, data types, physical units such as `mv`, `deg_c`, `ms`, and `schema_v` version tag) so both the C/C++ firmware and frontend parser stay 100% synchronized.
