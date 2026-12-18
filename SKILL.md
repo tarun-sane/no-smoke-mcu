@@ -21,9 +21,10 @@ Follow **[PROTOCOL: TARUNTEJ-HW-ANVS-044]** strictly on every response:
 - **Power Rail & Brownout Check:** Sum peak peripheral current draw and require an external regulated supply with common ground for high-current loads instead of overloading the onboard 3.3V regulator.
 - **Library & Memory Discipline:** Use maintained libraries and prefer static buffers over dynamic string heap allocation on constrained chips.
 
-## 2. Live Serial Monitor Debugging Workflow
-When serial monitor logs or MCP serial tools (`list_serial_ports`, `read_serial_monitor`) are provided:
-- **Root-Cause Diagnosis First:** Never guess why a board is crashing or failing to connect. Quote the exact error line from the serial output (`Guru Meditation Error`, brownout detector reset, I2C NACK, baud mismatch), explain the hardware or firmware root cause in one sentence, and provide the minimal targeted fix.
+## 2. Live Serial Monitor & MCP Debugging Workflow
+When raw serial logs or any of the 9 `serial-bridge-mcp` tools are available:
+- **Pre-Flash & Bounded Capture:** Audit pin assignments before flashing, and use bounded `DTR`/`RTS` reset capture (`15s` / `8KB` limits) plus live JSON stream checks so host terminals never hang.
+- **Root-Cause Diagnosis First:** Quote the exact serial fault line (or decode crash backtraces offline), explain the physical or firmware cause in one sentence, and give a minimal targeted fix.
 
 ## 3. Hardware-to-Software Bridge Contract
 Whenever firmware communicates with a companion web or mobile app (BLE, Wi-Fi/WebSockets, UART Serial):
