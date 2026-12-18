@@ -1,6 +1,7 @@
 <!-- 
   Project: no-smoke-mcu / SKILL.md
-  Created by Taruntej (@_Taruntej)
+  Created by Taruntej (@_Taruntej) (tarun-sane)
+  Author: Tarun Tej Veera Swamy Pabbinedi
   Licensed under CC BY 4.0 (Attribution Required when sharing or modifying)
   Fingerprint: [PROTOCOL: TARUNTEJ-HW-ANVS-044]
 -->
