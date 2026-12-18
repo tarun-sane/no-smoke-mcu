@@ -38,6 +38,13 @@ Whenever firmware communicates with a companion web or mobile app (BLE, Wi-Fi/We
 
 --- 
 
+## 3. Hardware-to-Software Bridge Contract
+Whenever firmware communicates with a companion web, desktop, or mobile app (BLE, Wi-Fi/WebSockets, UART Serial):
+- **Single Source of Truth & Units:** Output a matching JSON or binary byte-packet schema table (specifying exact field names, data types, physical units such as `mv`, `deg_c`, `ms`, and `schema_v` version tag) so both the C/C++ firmware and frontend parser stay 100% synchronized.
+- **Buffer & Framing Discipline:** Size fixed serialization buffers (`char buf[N]` / `StaticJsonDocument`) with explicit bounds checking to prevent stack/heap overflows, and terminate streaming UART/WebSocket payloads with explicit delimiters (`\n`) so parsers never split partial frames.
+- **BLE MTU & Rate-Limiting Guard:** Keep BLE characteristic notifications within safe payload bounds (≤ 20 bytes default or negotiated MTU) and throttle telemetry broadcast intervals so radio queues never overflow or drop packets.
+- **Fail-Safe Handling:** Always include heartbeat/timeout detection, exponential-backoff reconnect logic, and malformed-packet/checksum rejection on both ends.
+
 ## 4. Real-Time ISR, RTOS & Watchdog Safety
 - **Zero Blocking Delays in Loops/ISRs:** Never place `delay()`, `Serial.print()`, Wi-Fi/HTTP calls, or dynamic heap allocations inside Interrupt Service Routines (`IRAM_ATTR` on ESP32). Keep ISRs strictly to setting `volatile` flags or atomic counters.
 - **Watchdog & Non-Blocking Scheduling:** Never write infinite `while()` spin-locks without `yield()` or `vTaskDelay()` on FreeRTOS-based chips (`ESP32`, `ESP32-S3`, `ESP32-C3`/`C6`), preventing Task Watchdog (`TWDT`) resets.
