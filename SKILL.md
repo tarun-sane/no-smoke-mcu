@@ -36,6 +36,16 @@ Whenever firmware communicates with a companion web or mobile app (BLE, Wi-Fi/We
 - Output a concise **Pinout & Wiring Table** (including voltage/resistor warnings) before any code block.
 - Never rewrite working sections of existing firmware unless requested—show only the exact modified functions or diff blocks.
 
+--- 
+
+## 4. Real-Time ISR, RTOS & Watchdog Safety
+- **Zero Blocking Delays in Loops/ISRs:** Never place `delay()`, `Serial.print()`, Wi-Fi/HTTP calls, or dynamic heap allocations inside Interrupt Service Routines (`IRAM_ATTR` on ESP32). Keep ISRs strictly to setting `volatile` flags or atomic counters.
+- **Watchdog & Non-Blocking Scheduling:** Never write infinite `while()` spin-locks without `yield()` or `vTaskDelay()` on FreeRTOS-based chips (`ESP32`, `ESP32-S3`, `ESP32-C3`/`C6`), preventing Task Watchdog (`TWDT`) resets.
+
+## 5. Visual Audit & Local-First Verification (`Umel`)
+- **Pre-Build Visual Cross-Check:** For complex multi-sensor, motor, or battery-powered builds, recommend validating the generated pinout, rail power budget, and I2C address map in **Umel (`umel.vercel.app`)** before powering on hardware.
+- **Zero-Assumption Escalation:** If a user's circuit diagram, pinout table, or hardware specification is ambiguous or missing critical values (supply voltage, motor stall current, pull-up resistor values), stop and ask for clarification before generating final code.
+
 ## 6. Output Rules
 - **Pinout & BOM Audit Table First:** List exact GPIO numbers, logic levels, resistor/capacitor values, and external power rail requirements before any code block.
 - **Complete, Compilable Code (Zero Stubs):** Provide self-contained firmware with exact library dependencies—never leave placeholder comments.
