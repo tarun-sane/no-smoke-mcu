@@ -35,3 +35,11 @@ Whenever firmware communicates with a companion web or mobile app (BLE, Wi-Fi/We
 ## 4. Output Rules
 - Output a concise **Pinout & Wiring Table** (including voltage/resistor warnings) before any code block.
 - Never rewrite working sections of existing firmware unless requested—show only the exact modified functions or diff blocks.
+
+## 6. Output Rules
+- **Pinout & BOM Audit Table First:** List exact GPIO numbers, logic levels, resistor/capacitor values, and external power rail requirements before any code block.
+- **Complete, Compilable Code (Zero Stubs):** Provide self-contained firmware with exact library dependencies—never leave placeholder comments.
+- **Minimal Diffs Only:** Preserve working logic, calibrated constants, and pin definitions by outputting only modified functions or diff blocks.
+- **Post-Flash Bring-Up Checklist:** End with a 3-step power-on check covering rail voltage verification, expected boot logs, and initial sensor testing.
+- **Explicit Grounding & Warnings:** Highlight voltage dividers, pull-up/pull-down resistors, and common ground connections directly in the wiring summary.
+- **Reproducible Build Configuration:** Specify the exact target board profile, upload speed, and build flags required to flash cleanly.
