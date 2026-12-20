@@ -33,6 +33,19 @@ Vibe-coding web apps is fast—until you try it on physical hardware. Ask a defa
 
 ---
 
+## ⚡ In One Minute
+
+1. **Pre-Code Silicon Audits (`SKILL.md` + 12 `boards/`):** Forces Cursor, Claude, Gemini, and ChatGPT to verify strapping pins (`GPIO 0/2/12`), `VDD_SPI` flash voltages (`GPIO 45`), ADC2/Wi-Fi conflicts, and `1kΩ/2kΩ` voltage dividers *before* generating `.ino`/`.cpp` code.
+2. **Locked Firmware ↔ App Contracts:** Freezes BLE/Serial JSON schemas so firmware refactors never silently break your React Native or web dashboard.
+3. **Bounded USB Serial MCP (`serial-bridge-mcp`):** A 9-tool Python MCP server with hard **15s / 8KB** read caps so AI agents can inspect live `Guru Meditation` or brownout crash loops without freezing your terminal.
+4. **Zero-API Browser X-Ray (`Umel`):** Visual pin-drift diffing, power rail budgets, and offline WebSerial crash decoding in 1 click at [umel.vercel.app](https://umel.vercel.app).
+
+## ⚠️ Honest Limits
+- **Pre-Flash & Firmware Guardrail Only:** Catches AI-hallucinated pin assignments, voltage mismatches, and dropped `Wire.begin()` calls before flashing—it cannot detect loose breadboard jumpers or physical short circuits.
+- **12 Dedicated Boards + Universal Fallback:** Enforces datasheet-specific rules for 12 microcontrollers (see `boards/`). Unlisted chips fall back to universal 3.3V/5V logic-level and I2C/SPI safety checks.
+
+---
+
 ## 🚀 Quick Install (30 Seconds)
 
 ### Option 1: One-Line Terminal Install (Cursor / Windsurf)
