@@ -1,1 +1,41 @@
-mcp-server/pyproject.toml
+# SPDX-License-Identifier: Apache-2.0
+# Copyright (c) 2026 Tarun Tej V.S (@_Taruntej)
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "serial-bridge-mcp"
+version = "2.0.0"
+description = "9-tool closed-loop USB serial bridge MCP server with pre-flash ESP32 pin auditing and offline crash decoding."
+readme = "README.md"
+requires-python = ">=3.10"
+license = "Apache-2.0"
+authors = [
+  { name = "Tarun Tej V.S" }
+]
+keywords = ["mcp", "esp32", "arduino", "serial", "embedded", "robotics", "ai-agents"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Intended Audience :: Developers",
+  "License :: OSI Approved :: Apache Software License",
+  "Programming Language :: Python :: 3",
+  "Topic :: Scientific/Engineering :: Electronic Design Automation (EDA)",
+]
+dependencies = [
+  "mcp>=2.0.0",
+  "pyserial>=3.5",
+]
+
+[project.urls]
+Homepage = "https://github.com/tarun-sane/no-smoke-mcu/"
+Repository = "https://github.com/tarun-sane/no-smoke-mcu/tree/main/mcp-server"
+Issues = "https://github.com/tarun-sane/no-smoke-mcu/issues"
+
+[project.scripts]
+serial-bridge-mcp = "server:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["."]
+
