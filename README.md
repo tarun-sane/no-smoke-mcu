@@ -73,7 +73,7 @@ Give **Cursor**, **Claude Desktop**, **Windsurf**, or **Google Antigravity** saf
 ```
 
 ### Option 3: Manual Setup (Any AI Tool)
-1. Copy the contents of [`SKILL.md`](./SKILL.md).
+1. Copy the contents of [`SKILL.md`](./SKILL.md)  (and your specific microcontroller rulebook from [`boards/`](./boards/)).
 2. Paste it into:
    - **Cursor / Windsurf:** `.cursorrules` or `.windsurfrules` in your project root.
    - **Claude Projects / Gemini Gems:** **Custom Instructions**.
