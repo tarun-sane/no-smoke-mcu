@@ -61,9 +61,9 @@ For **Void IDE / VS Code** (`settings.json`), place it under `"mcp": { "servers"
 
 ## 📜 License & Attribution
 
-Created by **Tarun Tej V.S** ([@_Taruntej](https://x.com)).
+Created by **Tarun Tej V.S** ([@_Taruntej](https://x.com/@_taruntej)).
 
 `serial-bridge-mcp` (`mcp-server/`) is licensed under the **Apache License 2.0 (`Apache-2.0`)** — see the root [`LICENSE-APACHE`](../LICENSE-APACHE) and [`NOTICE`](../NOTICE) files for full terms and attribution requirements.
 
-*(Note: Hardware prompt guardrails and board rulebooks in the parent [`no-smoke-mcu`](https://github.com) repository are licensed separately under [`CC-BY-4.0`](../LICENSE).)*
+*(Note: Hardware prompt guardrails and board rulebooks in the parent [`no-smoke-mcu`](https://github.com/tarun-sane/no-smoke-mcu/) repository are licensed separately under [`CC-BY-4.0`](../LICENSE).)*
 
