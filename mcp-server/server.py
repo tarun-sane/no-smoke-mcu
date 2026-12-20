@@ -254,6 +254,13 @@ def decode_esp32_crash(log_text: str) -> str:
     return "### ESP32 Crash Root-Cause Diagnosis\n" + "\n".join(findings)
 
 
+def main() -> None:
+    mcp.run()
+
+
+if __name__ == "__main__":
+    main()
+
 
 
 
