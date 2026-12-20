@@ -53,8 +53,26 @@ Run this in your project root to drop `no-smoke-mcu` straight into `.cursorrules
 ```bash
 curl -sL https://raw.githubusercontent.com/tarun-sane/no-smoke-mcu/refs/heads/main/SKILL.md -o .cursorrules
 ```
+### Option 2: 5-Second USB Serial MCP Install (`uvx` — No Clone Required)
 
-### Option 2: Manual Setup (Any AI Tool)
+Give **Cursor**, **Claude Desktop**, **Windsurf**, or **Google Antigravity** safe, bounded USB serial access (`15s / 8KB` caps) directly from GitHub:
+
+```json
+{
+  "mcpServers": {
+    "serial-bridge": {
+      "command": "uvx",
+      "args": [
+        "--from",
+        "git+https://github.com/tarun-sane/no-smoke-mcu#subdirectory=mcp-server",
+        "serial-bridge-mcp"
+      ]
+    }
+  }
+}
+```
+
+### Option 3: Manual Setup (Any AI Tool)
 1. Copy the contents of [`SKILL.md`](./SKILL.md).
 2. Paste it into:
    - **Cursor / Windsurf:** `.cursorrules` or `.windsurfrules` in your project root.
