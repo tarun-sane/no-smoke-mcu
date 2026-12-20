@@ -20,7 +20,30 @@ A **9-tool** closed-loop Python **Model Context Protocol (MCP)** server (`MCPSer
 8. `compile_and_flash(port, project_dir, fqbn)` — Runs `pre_flash_pin_audit`, compiles & uploads via PlatformIO or `arduino-cli`, and captures boot logs.
 9. `decode_esp32_crash(log_text)` — Translates `Guru Meditation Error` panics into plain-English fixes offline.
 
-## 🚀 60-Second Setup (Python 3.10+)
+----
+
+## 🚀 Quick Setup (Python 3.10+)
+
+### ⚡ Option A: 5-Second `uvx` Setup (Recommended — No Clone or `.venv` Needed)
+
+Add this directly to **Google Antigravity** (`~/.gemini/config/mcp_config.json`), **Cursor** (`~/.cursor/mcp.json`), or **Claude Desktop**:
+
+```json
+{
+  "mcpServers": {
+    "serial-bridge": {
+      "command": "uvx",
+      "args": [
+        "--from",
+        "git+https://github.com/tarun-sane/no-smoke-mcu#subdirectory=mcp-server",
+        "serial-bridge-mcp"
+      ]
+    }
+  }
+}
+```
+
+### Option B: Manual Virtual Environment Setup (Python 3.10+)
 
 ### 1. Create Virtual Environment & Install Dependencies
 ```bash
