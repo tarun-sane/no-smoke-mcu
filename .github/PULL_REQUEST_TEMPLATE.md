@@ -1,6 +1,7 @@
 ## Summary
 <!-- What board rulebook, wiring example, or fix does this PR add, and what hardware failure mode does it prevent? -->
 
+
 ## Related Issue
 <!-- Link the issue this resolves (e.g., Closes #12), or write "N/A". -->
 Closes #
