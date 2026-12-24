@@ -22,6 +22,11 @@ A **9-tool** closed-loop Python **Model Context Protocol (MCP)** server (`MCPSer
 
 ----
 
+
+https://github.com/user-attachments/assets/46d1e330-36ae-435e-89c1-c86615f9b64a
+
+----
+
 ## 🚀 Quick Setup (Python 3.10+)
 
 ### ⚡ Option A: 5-Second `uvx` Setup (Recommended — No Clone or `.venv` Needed)
