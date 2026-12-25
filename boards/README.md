@@ -16,3 +16,14 @@ Board-specific pinout locks, boot-strapping traps, voltage limits, and current b
 | **Teensy 4.0 / 4.1** | [`teensy-4.md`](teensy-4.md) | `3.3V` | Zero `5V` Tolerance on `i.MX RT1062`, `4mA` Pin Drive, `3.3V` CAN-FD |
 | **ESP32-H2** | RISC-V Thread / Zigbee / BLE (`3.3V`) | **Zero Wi-Fi radio** guardrail, `GPIO 2/8/9/25` strapping, `GPIO 26/27` USB | [`esp32-h2.md`](esp32-h2.md) |
 | **ESP32-P4** | Dual RISC-V @ 400MHz (`3.3V`) | **No native Wi-Fi/BLE** (`esp_hosted` SDIO), MIPI-CSI/DSI lanes, PSRAM cache sync | [`esp32-p4.md`](esp32-p4.md) |
+| **ESP32-S2** | [`esp32-s2.md`](esp32-s2.md) | `3.3V` | `GPIO 19/20` Native USB OTG, `GPIO 26–32` Flash/PSRAM, `GPIO 45/46`, Zero BLE |
+| **ESP32-C2** | [`esp32-c2.md`](esp32-c2.md) | `3.3V` | `GPIO 11–17` Internal Flash, `GPIO 8/9` Strapping, `GPIO 19/20` UART0 Console |
+| **ESP32-C5** | [`esp32-c5.md`](esp32-c5.md) | `3.3V` | `GPIO 13/14` Native USB, `GPIO 16–22` Flash/PSRAM, `GPIO 2/3/7/25–28` Strapping |
+| **RP2350 (Pico 2)** | [`rp2350-pico2.md`](rp2350-pico2.md) | `3.3V` (`5V`-tol digital) | `GP26–28` ADC `3.3V` Max, `GP23/24/29` Reserved, `E9` Pull-Down Erratum |
+| **STM32F411 (Black Pill)** | [`stm32f4-blackpill.md`](stm32f4-blackpill.md) | `3.3V` (`FT` `5V`-in) | `PA13/PA14` SWD Lockout, `TTa` `3.3V` ADC Pins, `PC14/15` & `PH0/1` Crystals |
+| **STM32H7** | [`stm32h7.md`](stm32h7.md) | `3.3V` (`FT` `5V`-in) | `PA13/PA14` SWD Lockout, `TTa` `3.3V` ADC Pins, `BOOT0` DFU Recovery Trap |
+| **Seeed XIAO SAMD21** | [`xiao-samd21.md`](xiao-samd21.md) | `3.3V` | Zero `5V` Tolerance, `2mA` Default Drive, `D5/D7` Shared Interrupt |
+| **Arduino Mega 2560** | [`arduino-mega-2560.md`](arduino-mega-2560.md) | `5.0V` | `5V` Onboard `I2C` Pull-Ups, `50mA` `3.3V` Pin Cap, `200mA` Total Chip Limit |
+| **Arduino Nano Every** | [`arduino-nano-every.md`](arduino-nano-every.md) | `5.0V` | `5V -> 3.3V` Sensor Burnout, `D11` Lacks PWM, `100mA` Port-Group Cap |
+| **Arduino Nano R3** | [`arduino-nano-r3.md`](arduino-nano-r3.md) | `5.0V` | `A6/A7` Analog-Only Inputs, `5V` Burnout Guard, `2KB` SRAM `F()` Macro |
+| **ATtiny85** | [`attiny85.md`](attiny85.md) | `2.7V–5.5V` | `PB5` `RSTDISBL` Fuse Lockout, `PB0–2` ISP Clash, `200mA` Package Limit |
