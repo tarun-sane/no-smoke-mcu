@@ -21,20 +21,16 @@ A **9-tool** closed-loop Python **Model Context Protocol (MCP)** server (`MCPSer
 9. `decode_esp32_crash(log_text)` — Translates `Guru Meditation Error` panics into plain-English fixes offline.
 
 ----
-
+## Tool Use
 
 <img width="960" height="540" alt="ToolUse" src="https://github.com/user-attachments/assets/6b0dd30e-7f30-4f84-92e4-eca57788b6dd" />
 
 
 ----
-
-## Tools Use
-
-https://github.com/user-attachments/assets/2121962d-6eb4-430d-aad5-8de778d20c35
-
 ## All Tools List 
 
-https://github.com/user-attachments/assets/78a6feef-2bc5-4fac-a7f0-4c839b0952a4
+
+<img width="960" height="540" alt="AllToolsList" src="https://github.com/user-attachments/assets/a07d3338-b63c-47b1-acb9-e2b70511094f" />
 
  
 ----
