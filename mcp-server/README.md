@@ -23,10 +23,13 @@ A **9-tool** closed-loop Python **Model Context Protocol (MCP)** server (`MCPSer
 ----
 
 
-<img width="960" height="540" alt="ToolUse" src="https://github.com/user-attachments/assets/17dd86b5-23fe-4030-a2ac-6bfaee3e6ef6" />
+## Tools Use
 
+https://github.com/user-attachments/assets/2121962d-6eb4-430d-aad5-8de778d20c35
 
-<img width="960" height="540" alt="AllToolsList" src="https://github.com/user-attachments/assets/99ab6eee-fea2-4437-96a8-496aba9644c3" />
+## All Tools List 
+
+https://github.com/user-attachments/assets/78a6feef-2bc5-4fac-a7f0-4c839b0952a4
 
  
 ----
@@ -99,3 +102,4 @@ Created by **Tarun Tej V.S** ([@_Taruntej](https://x.com/@_taruntej)).
 
 *(Note: Hardware prompt guardrails and board rulebooks in the parent [`no-smoke-mcu`](https://github.com/tarun-sane/no-smoke-mcu/) repository are licensed separately under [`CC-BY-4.0`](../LICENSE).)*
 
+---
