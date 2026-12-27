@@ -23,6 +23,11 @@ A **9-tool** closed-loop Python **Model Context Protocol (MCP)** server (`MCPSer
 ----
 
 
+<img width="960" height="540" alt="ToolUse" src="https://github.com/user-attachments/assets/6b0dd30e-7f30-4f84-92e4-eca57788b6dd" />
+
+
+----
+
 ## Tools Use
 
 https://github.com/user-attachments/assets/2121962d-6eb4-430d-aad5-8de778d20c35
