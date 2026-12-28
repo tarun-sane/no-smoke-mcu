@@ -1,4 +1,4 @@
-# ⚡ no-smoke-mcu
+<img width="1600" height="1168" alt="image" src="https://github.com/user-attachments/assets/7102d70d-f558-4901-a5ed-8b14de4e5163" /># ⚡ no-smoke-mcu
 
 **Stop AI from frying your ESP32/Arduino. ⚡ An open-source, anti-hallucination embedded & electronics skill prompt (`SKILL.md`) built for vibe-coders, makers, robotics hackers, and hardware builders.**
 
@@ -56,10 +56,26 @@ Run this in your project root to drop `no-smoke-mcu` straight into `.cursorrules
 ```bash
 curl -sL https://raw.githubusercontent.com/tarun-sane/no-smoke-mcu/refs/heads/main/SKILL.md -o .cursorrules
 ```
-### Option 2: 5-Second USB Serial MCP Install (`uvx` — No Clone Required)
+### Option 2: 5-Second USB Serial MCP Install (PyPI — `pip` / `uvx`)
 
-Give **Cursor**, **Claude Desktop**, **Windsurf**, or **Google Antigravity** safe, bounded USB serial access (`15s / 8KB` caps) directly from GitHub:
+Install via pip:
+```bash
+pip install serial-bridge-mcp
+```
 
+Or add directly to **Cursor**, **Claude Desktop**, **Windsurf**, or **Google Antigravity** (`uvx` runs it from PyPI with zero manual install):
+```json
+{
+  "mcpServers": {
+    "serial-bridge": {
+      "command": "uvx",
+      "args": ["serial-bridge-mcp"]
+    }
+  }
+}
+```
+
+*Or from GitHub `main` (bleeding-edge):*
 ```json
 {
   "mcpServers": {
