@@ -1,4 +1,4 @@
-<img width="1600" height="1168" alt="image" src="https://github.com/user-attachments/assets/7102d70d-f558-4901-a5ed-8b14de4e5163" /># ⚡ no-smoke-mcu
+# ⚡ no-smoke-mcu
 
 **Stop AI from frying your ESP32/Arduino. ⚡ An open-source, anti-hallucination embedded & electronics skill prompt (`SKILL.md`) built for vibe-coders, makers, robotics hackers, and hardware builders.**
 
