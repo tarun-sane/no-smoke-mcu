@@ -5,7 +5,10 @@
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey.svg)](LICENSE) 
 [![License: Apache 2.0](https://img.shields.io/badge/License-Apache_2.0-green.svg)](LICENSE-APACHE)
 [![Created by Taruntej](https://img.shields.io/badge/Built_by-Taruntej-blue.svg)](https://x.com/@_taruntej)
+![PyPI Version](https://img.shields.io/pypi/v/serial-bridge-mcp)
+![PyPI Downloads](https://img.shields.io/pypi/dm/serial-bridge-mcp)
 
+ 
 
 
 Vibe-coding web apps is fast—until you try it on physical hardware. Ask a default LLM to wire an ESP32 and it will happily assign boot-loop strapping pins, feed 5V signals into 3.3V GPIOs, or break your Bluetooth JSON payloads.
