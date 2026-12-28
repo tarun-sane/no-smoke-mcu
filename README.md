@@ -38,14 +38,14 @@ Vibe-coding web apps is fast—until you try it on physical hardware. Ask a defa
 
 ## ⚡ In One Minute
 
-1. **Pre-Code Silicon Audits (`SKILL.md` + 12 `boards/`):** Forces Cursor, Claude, Gemini, and ChatGPT to verify strapping pins (`GPIO 0/2/12`), `VDD_SPI` flash voltages (`GPIO 45`), ADC2/Wi-Fi conflicts, and `1kΩ/2kΩ` voltage dividers *before* generating `.ino`/`.cpp` code.
+1. **Pre-Code Silicon Audits (`SKILL.md` + 23 `boards/`):** Forces Cursor, Claude, Gemini, and ChatGPT to verify strapping pins (`GPIO 0/2/12`), `VDD_SPI` flash voltages (`GPIO 45`), ADC2/Wi-Fi conflicts, and `1kΩ/2kΩ` voltage dividers *before* generating `.ino`/`.cpp` code.
 2. **Locked Firmware ↔ App Contracts:** Freezes BLE/Serial JSON schemas so firmware refactors never silently break your React Native or web dashboard.
 3. **Bounded USB Serial MCP (`serial-bridge-mcp`):** A 9-tool Python MCP server with hard **15s / 8KB** read caps so AI agents can inspect live `Guru Meditation` or brownout crash loops without freezing your terminal.
 4. **Zero-API Browser X-Ray (`Umel`):** Visual pin-drift diffing, power rail budgets, and offline WebSerial crash decoding in 1 click at [umel.vercel.app](https://umel.vercel.app).
 
 ## ⚠️ Honest Limits
 - **Pre-Flash & Firmware Guardrail Only:** Catches AI-hallucinated pin assignments, voltage mismatches, and dropped `Wire.begin()` calls before flashing—it cannot detect loose breadboard jumpers or physical short circuits.
-- **12 Dedicated Boards + Universal Fallback:** Enforces datasheet-specific rules for 12 microcontrollers (see `boards/`). Unlisted chips fall back to universal 3.3V/5V logic-level and I2C/SPI safety checks.
+- **22 Dedicated Boards + Universal Fallback:** Enforces datasheet-specific rules for 23 microcontrollers (see `boards/`). Unlisted chips fall back to universal 3.3V/5V logic-level and I2C/SPI safety checks.
 
 ---
 
@@ -103,7 +103,7 @@ Or add directly to **Cursor**, **Claude Desktop**, **Windsurf**, or **Google Ant
 ## 📂 Repository Map
 
 - **[`SKILL.md`](SKILL.md):** Core anti-hallucination prompt rules for logic levels, strapping pins, memory limits, and locked firmware-to-app JSON contracts.
-- **[`boards/`](boards/README.md):** Dedicated silicon safety rulebooks across 12 boards (`ESP32-WROOM-32`, `ESP32-S3`, `ESP32-C3`, `ESP32-C6`, `ESP8266`, `RP2040`, `STM32F103`, `Arduino Uno R3`, `nRF52840`,  `Teensy 4.0/4.1` , `ESP32-h2` , and `ESP32-p4` ).
+- **[`boards/`](boards/README.md):** Dedicated silicon safety rulebooks across 23 boards (`ESP32-WROOM-32`, `ESP32-S3`, `ESP32-C3`, `ESP32-C6`, `ESP8266`, `RP2040`, `STM32F103`, `Arduino Uno R3`, `nRF52840`,  `Teensy 4.0/4.1` , `ESP32-h2` , and `ESP32-p4` ).
 - **[`mcp-server/`](mcp-server/README.md):** 9-tool Python MCP server (`serial-bridge-mcp`) with hard time and byte caps (`15s` / `8KB`) so serial ports never lock up.
 - **[`examples/`](examples/):** Verified pinout tables, level-shifter audits, and JSON contracts covering sensors, motors, displays, rockets, drones, and robotics.
 
@@ -115,8 +115,8 @@ Or add directly to **Cursor**, **Claude Desktop**, **Windsurf**, or **Google Ant
 - [x] **v1.0 (Live):** `SKILL.md` — Anti-hallucination GPIO, voltage, memory, and firmware-to-app contract guardrails.
 - [x] **v1.2 (Live):** **[Umel (`umel.vercel.app`)](https://vercel.app)** — 8-tool local-first Swiss browser workbench for pin-drift diffing, pinout X-ray, power budgets & WebSerial crash decoding.
 - [x] **v1.5 (Live):** **[`examples/`](examples/)** — Verified pinout tables, level-shifter audits, and locked JSON contracts across sensors, motors, rockets, drones, and robotics.
-- [x] **v1.9 (Live):** **[`boards/`](boards/README.md)** — Dedicated silicon safety rulebooks across 12 microcontroller architectures (`ESP32`, `S3`, `C3`, `C6`, `ESP8266`, `RP2040`, `STM32`, `Uno R3`, `nRF52840`, `Teensy 4` , `ESP32-h2` , `ESP32-p4`  ).
-- [x] **v2.0 (live):** **[`mcp-server/`](mcp-server/README.md)** (`serial-bridge-mcp`) — 9-tool Python MCP server connecting USB serial ports directly to AI agents for bounded live crash-log debugging (`15s / 8KB`) without hanging terminals.
+- [x] **v1.9 (Live):** **[`boards/`](boards/README.md)** — Dedicated silicon safety rulebooks across 23 microcontroller architectures (`ESP32`, `S3`, `C3`, `C6`, `ESP8266`, `RP2040`, `STM32`, `Uno R3`, `nRF52840`, `Teensy 4` , `ESP32-h2` , `ESP32-p4`  ).
+- [x] **v2.0 (Live):** **[`mcp-server/`](mcp-server/README.md)** (`serial-bridge-mcp`) — 9-tool Python MCP server connecting USB serial ports directly to AI agents for bounded live crash-log debugging (`15s / 8KB`) without hanging terminals.
 
 
 ---
