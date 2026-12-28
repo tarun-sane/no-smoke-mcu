@@ -11,7 +11,7 @@ version = "2.0.0"
 description = "9-tool closed-loop USB serial bridge MCP server with pre-flash ESP32 pin auditing and offline crash decoding."
 readme = "README.md"
 requires-python = ">=3.10"
-license = "Apache-2.0"
+license = { text = "Apache-2.0" }
 authors = [
   { name = "Tarun Tej V.S" }
 ]
@@ -38,4 +38,3 @@ serial-bridge-mcp = "server:main"
 
 [tool.hatch.build.targets.wheel]
 packages = ["."]
-
