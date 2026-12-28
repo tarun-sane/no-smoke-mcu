@@ -37,9 +37,27 @@ A **9-tool** closed-loop Python **Model Context Protocol (MCP)** server (`MCPSer
 
 ## 🚀 Quick Setup (Python 3.10+)
 
-### ⚡ Option A: 5-Second `uvx` Setup (Recommended — No Clone or `.venv` Needed)
+### ⚡ Option A: 5-Second PyPI Setup (`pip` / `uvx` — Recommended)
 
-Add this directly to **Google Antigravity** (`~/.gemini/config/mcp_config.json`), **Cursor** (`~/.cursor/mcp.json`), or **Claude Desktop**:
+Install via pip:
+```bash
+pip install serial-bridge-mcp
+```
+
+Or add directly to **Google Antigravity** (`~/.gemini/config/mcp_config.json`), **Cursor** (`~/.cursor/mcp.json`), or **Claude Desktop** (`uvx` runs it from PyPI with zero manual install):
+
+```json
+{
+  "mcpServers": {
+    "serial-bridge": {
+      "command": "uvx",
+      "args": ["serial-bridge-mcp"]
+    }
+  }
+}
+```
+
+*Or from GitHub `main` (bleeding-edge):*
 
 ```json
 {
