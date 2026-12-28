@@ -45,7 +45,7 @@ Vibe-coding web apps is fast—until you try it on physical hardware. Ask a defa
 
 ## ⚠️ Honest Limits
 - **Pre-Flash & Firmware Guardrail Only:** Catches AI-hallucinated pin assignments, voltage mismatches, and dropped `Wire.begin()` calls before flashing—it cannot detect loose breadboard jumpers or physical short circuits.
-- **22 Dedicated Boards + Universal Fallback:** Enforces datasheet-specific rules for 23 microcontrollers (see `boards/`). Unlisted chips fall back to universal 3.3V/5V logic-level and I2C/SPI safety checks.
+- **23 Dedicated Boards + Universal Fallback:** Enforces datasheet-specific rules for 23 microcontrollers (see `boards/`). Unlisted chips fall back to universal 3.3V/5V logic-level and I2C/SPI safety checks.
 
 ---
 
@@ -103,7 +103,7 @@ Or add directly to **Cursor**, **Claude Desktop**, **Windsurf**, or **Google Ant
 ## 📂 Repository Map
 
 - **[`SKILL.md`](SKILL.md):** Core anti-hallucination prompt rules for logic levels, strapping pins, memory limits, and locked firmware-to-app JSON contracts.
-- **[`boards/`](boards/README.md):** Dedicated silicon safety rulebooks across 23 boards (`ESP32-WROOM-32`, `ESP32-S3`, `ESP32-C3`, `ESP32-C6`, `ESP8266`, `RP2040`, `STM32F103`, `Arduino Uno R3`, `nRF52840`,  `Teensy 4.0/4.1` , `ESP32-h2` , and `ESP32-p4` ).
+- **[`boards/`](boards/README.md):**  Dedicated silicon safety rulebooks across 23 boards (`ESP32-WROOM-32`, `ESP32-S2`, `ESP32-S3`, `ESP32-C2`, `ESP32-C3`, `ESP32-C5`, `ESP32-C6`, `ESP32-H2`, `ESP32-P4`, `ESP8266`, `RP2040`, `RP2350`, `STM32F103`, `STM32F411`, `STM32H7`, `Arduino Uno R3`, `Arduino Mega 2560`, `Arduino Nano R3`, `Arduino Nano Every`, `ATtiny85`, `nRF52840`, `Teensy 4.0/4.1`, and `XIAO SAMD21`).
 - **[`mcp-server/`](mcp-server/README.md):** 9-tool Python MCP server (`serial-bridge-mcp`) with hard time and byte caps (`15s` / `8KB`) so serial ports never lock up.
 - **[`examples/`](examples/):** Verified pinout tables, level-shifter audits, and JSON contracts covering sensors, motors, displays, rockets, drones, and robotics.
 
