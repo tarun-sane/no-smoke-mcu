@@ -1,6 +1,6 @@
 # ⚡ no-smoke-mcu
 
-**Stop AI from frying your ESP32/Arduino. ⚡ An open-source, anti-hallucination embedded & electronics skill prompt (`SKILL.md`) built for vibe-coders, makers, robotics hackers, and hardware builders.**
+**Stop AI from frying your ESP32/Arduino. ⚡ An open-source, anti-hallucination embedded & electronics skill prompt (`SKILL.md`) & MCP built for vibe-coders, makers, robotics hackers, and hardware builders.**
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey.svg)](LICENSE) 
 [![License: Apache 2.0](https://img.shields.io/badge/License-Apache_2.0-green.svg)](LICENSE-APACHE)
