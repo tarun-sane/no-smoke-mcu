@@ -37,4 +37,4 @@ Issues = "https://github.com/tarun-sane/no-smoke-mcu/issues"
 serial-bridge-mcp = "server:main"
 
 [tool.hatch.build.targets.wheel]
-packages = ["."]
+only-include = ["server.py"]
