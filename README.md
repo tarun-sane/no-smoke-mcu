@@ -6,7 +6,7 @@
 [![License: Apache 2.0](https://img.shields.io/badge/License-Apache_2.0-green.svg)](LICENSE-APACHE)
 [![Created by Taruntej](https://img.shields.io/badge/Built_by-Taruntej-blue.svg)](https://x.com/@_taruntej)
 [![PyPI Version](https://img.shields.io/pypi/v/serial-bridge-mcp)](https://pypi.org/project/serial-bridge-mcp/)
-![PyPI Downloads](https://img.shields.io/pypi/dm/serial-bridge-mcp)
+[![PyPI Downloads](https://img.shields.io/pypi/dm/serial-bridge-mcp)](https://pypistats.org/packages/serial-bridge-mcp)
 
  
 
