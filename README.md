@@ -1,4 +1,4 @@
-# ⚡ no-smoke-mcu
+# <a name="top"></a>⚡ no-smoke-mcu
 
 **Stop AI from frying your ESP32/Arduino. ⚡ An open-source, anti-hallucination embedded & electronics skill prompt (`SKILL.md`) & MCP built for vibe-coders, makers, robotics hackers, and hardware builders.**
 
@@ -99,7 +99,8 @@ Or add directly to **Cursor**, **Claude Desktop**, **Windsurf**, or **Google Ant
    - **ChatGPT / Claude Web:** Paste at the start of your hardware build chat.
 
 ---
-> **🛡️ Saved a board from the magic smoke?** Hit **⭐ Star** at the top right to bookmark these 23 microcontroller rulebooks—and drop your build in [Discussions](https://github.com/tarun-sane/no-smoke-mcu/discussions/)!
+
+> **🛡️ Saved a board from the magic smoke?** Click **[⭐ Jump to Top & Star](#top)**  to bookmark these 23 microcontroller rulebooks—and drop your build in [Discussions](https://github.com/tarun-sane/no-smoke-mcu/discussions/)!
 
 ---
 
