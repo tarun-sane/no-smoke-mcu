@@ -99,6 +99,9 @@ Or add directly to **Cursor**, **Claude Desktop**, **Windsurf**, or **Google Ant
    - **ChatGPT / Claude Web:** Paste at the start of your hardware build chat.
 
 ---
+> **🛡️ Saved a board from the magic smoke?** Hit **⭐ Star** at the top right to bookmark these 23 microcontroller rulebooks—and drop your build in [Discussions](https://github.com/tarun-sane/no-smoke-mcu/discussions/)!
+
+---
 
 ## 📂 Repository Map
 
