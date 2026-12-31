@@ -1,3 +1,5 @@
+<!-- mcp-name: io.github.tarun-sane/serial-bridge-mcp -->
+
 # 🔌 serial-bridge-mcp (`no-smoke-mcu` v2.0)
 
 
