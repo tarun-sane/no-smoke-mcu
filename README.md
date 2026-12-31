@@ -6,7 +6,7 @@
 [![License: Apache 2.0](https://img.shields.io/badge/License-Apache_2.0-green.svg)](LICENSE-APACHE)
 [![Created by Taruntej](https://img.shields.io/badge/Built_by-Taruntej-blue.svg)](https://x.com/@_taruntej)
 [![PyPI Version](https://img.shields.io/pypi/v/serial-bridge-mcp)](https://pypi.org/project/serial-bridge-mcp/)
-[![Official MCP Registry](https://img.shields.io/badge/MCP_Registry-io.github.tarun--sane-111111?style=flat-square&logo=modelcontextprotocol&logoColor=white)](https://registry.modelcontextprotocol.io/?q=serial-bridge-mcp)
+[![Official MCP Registry](https://img.shields.io/badge/MCP_Registry-serial--bridge--mcp-111111?logo=modelcontextprotocol&logoColor=white)](https://registry.modelcontextprotocol.io/?q=serial-bridge-mcp)
 [![PyPI Downloads](https://img.shields.io/pypi/dm/serial-bridge-mcp)](https://pypistats.org/packages/serial-bridge-mcp)
 
  
