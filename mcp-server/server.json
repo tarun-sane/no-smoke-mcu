@@ -1,0 +1,22 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.tarun-sane/serial-bridge-mcp",
+  "title": "Serial Bridge MCP",
+  "description": "9-tool USB serial bridge MCP server for ESP32, RP2040, STM32 & Arduino with pre-flash pin auditing.",
+  "repository": {
+    "url": "https://github.com/tarun-sane/no-smoke-mcu/",
+    "source": "github",
+    "subfolder": "mcp-server"
+  },
+  "version": "2.0.1",
+  "packages": [
+    {
+      "registryType": "pypi",
+      "identifier": "serial-bridge-mcp",
+      "version": "2.0.1",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}
