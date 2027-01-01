@@ -114,6 +114,7 @@ Or add directly to **Cursor**, **Claude Desktop**, **Windsurf**, or **Google Ant
 - **[`boards/`](boards/README.md):**  Dedicated silicon safety rulebooks across 23 boards (`ESP32-WROOM-32`, `ESP32-S2`, `ESP32-S3`, `ESP32-C2`, `ESP32-C3`, `ESP32-C5`, `ESP32-C6`, `ESP32-H2`, `ESP32-P4`, `ESP8266`, `RP2040`, `RP2350`, `STM32F103`, `STM32F411`, `STM32H7`, `Arduino Uno R3`, `Arduino Mega 2560`, `Arduino Nano R3`, `Arduino Nano Every`, `ATtiny85`, `nRF52840`, `Teensy 4.0/4.1`, and `XIAO SAMD21`).
 - **[`mcp-server/`](mcp-server/README.md):** 9-tool Python MCP server (`serial-bridge-mcp`) with hard time and byte caps (`15s` / `8KB`) so serial ports never lock up.
 - **[`examples/`](examples/):** Verified pinout tables, level-shifter audits, and JSON contracts covering sensors, motors, displays, rockets, drones, and robotics.
+- **benchmark/ :** [`o4r-bench`](./benchmark/) — Reproducible 15-prompt LLM hardware failure benchmark (`prompts.json` + zero-dependency `evaluate.py` static silicon auditor) with public chat transcript verification.
 
 
 ---
