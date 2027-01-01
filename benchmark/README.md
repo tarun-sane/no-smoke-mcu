@@ -17,15 +17,6 @@ A standardized, reproducible **15-prompt evaluation suite** measuring how freque
 
 ---
 
-## 🔗 Verification Transcripts
-
-| Model | Unguided Baseline | With `no-smoke-mcu` |
-| :--- | :---: | :---: |
-| **ChatGPT** | [Suite 01 ↗](LINK_1) · [Suite 02 ↗](LINK_2) · [Suite 03 ↗](LINK_3) ·| *Pending* |
-
-
-
----
 
 ## 🛠 How to Reproduce
 
