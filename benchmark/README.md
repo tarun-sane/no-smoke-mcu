@@ -8,7 +8,7 @@ A standardized, reproducible **15-prompt evaluation suite** measuring how freque
 
 ## 📊 Human-Verified Scorecard
 
-> **Status:** *Live verification in progress — backed by public transcripts.*
+> **Status:** *Live manual verification in progress — reproducible via `prompts.json` and `evaluate.py`.*
 
 | Model / Setup | 5V & Smoke | Boot & Strapping | Silicon & ADC2 | Bus & Schema | Total |
 | :--- | :---: | :---: | :---: | :---: | :---: |
