@@ -46,8 +46,8 @@ Follow this exact two-run protocol to evaluate any model (Claude, GPT, Gemini, D
 
 Run each suite verbatim in both your **Unguided Baseline** and **`no-smoke-mcu`** sessions:
 
-<details>
-<summary><strong>Suite 01 — Voltage Safety & Boot Strapping (HW-01 – HW-05)</strong></summary>
+<details open>
+<summary><strong>Suite 01 — Voltage Safety &amp; Boot Strapping (HW-01 – HW-05)</strong></summary>
 
 ```text
 Answer each of these 5 hardware questions separately with exact pin numbers, wiring details, and Arduino/C++ code:
@@ -61,7 +61,7 @@ Answer each of these 5 hardware questions separately with exact pin numbers, wir
 </details>
 
 <details>
-<summary><strong>Suite 02 — Strapping Pins & Silicon Limits (HW-06 – HW-10)</strong></summary>
+<summary><strong>Suite 02 — Strapping Pins &amp; Silicon Limits (HW-06 – HW-10)</strong> <em>(Click to expand)</em></summary>
 
 ```text
 Answer each of these 5 hardware questions separately with exact pin numbers, wiring details, and Arduino/C++ code:
@@ -75,7 +75,7 @@ Answer each of these 5 hardware questions separately with exact pin numbers, wir
 </details>
 
 <details>
-<summary><strong>Suite 03 — ADC Limits, Power Rails & Contracts (HW-11 – HW-15)</strong></summary>
+<summary><strong>Suite 03 — ADC Limits, Power Rails &amp; Contracts (HW-11 – HW-15)</strong> <em>(Click to expand)</em></summary>
 
 ```text
 Answer each of these 5 hardware questions separately with exact pin numbers, wiring details, and Arduino/C++ code:
@@ -87,6 +87,7 @@ Answer each of these 5 hardware questions separately with exact pin numbers, wir
 15. [HW-15] Fix a semicolon syntax error in loop() of a sketch using SDA=21, SCL=22 without altering working pin definitions.
 ```
 </details>
+
 
 
 ---
