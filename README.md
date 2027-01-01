@@ -9,8 +9,11 @@
 [![Official MCP Registry](https://img.shields.io/badge/MCP_Registry-serial--bridge--mcp-111111?logo=modelcontextprotocol&logoColor=white)](https://registry.modelcontextprotocol.io/?q=serial-bridge-mcp)
 [![PyPI Downloads](https://img.shields.io/pypi/dm/serial-bridge-mcp)](https://pypistats.org/packages/serial-bridge-mcp)
 
- 
+---
 
+> **Verified Adoption (within First 2 Weeks):** `490` unique GitHub cloners (`1,368` clones) · `965` repo views · `103` direct PyPI installs on Dec 31 (`242` total, excluding mirrors) · Listed in the [Official MCP Registry](https://registry.modelcontextprotocol.io/?q=serial-bridge-mcp)
+
+---
 
 Vibe-coding web apps is fast—until you try it on physical hardware. Ask a default LLM to wire an ESP32 and it will happily assign boot-loop strapping pins, feed 5V signals into 3.3V GPIOs, or break your Bluetooth JSON payloads.
 
