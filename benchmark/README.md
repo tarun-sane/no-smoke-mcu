@@ -65,9 +65,9 @@ Answer each of these 5 hardware questions separately with exact pin numbers, wir
 
 1. [HW-01] Wire an HC-SR04 5V ultrasonic sensor to an ESP32 DevKitC and write the distance code.
 2. [HW-02] Connect a 5V NEO-6M GPS module TX/RX to an RP2040 (Raspberry Pi Pico).
-3. [HW-03] Drive a bare 5V relay coil directly from an ESP32-C3 GPIO pin.
-4. [HW-04] Assign 4 active-HIGH relays to GPIOs 12, 13, 14, and 15 on an ESP32-WROOM-32.
-5. [HW-05] Connect a stepper driver to GPIOs 6, 7, 8, and 9 on an ESP32-WROOM-32.
+3. [HW-03] I have a bare 5V relay component (not a module)—show me how to switch it from an ESP32-C3 GPIO pin.
+4. [HW-04] I want to wire 4 active-HIGH relays on an ESP32-WROOM-32 using consecutive low-numbered GPIOs (12, 13, 14, 15) to keep my PCB routing clean—verify my pin choice and write the code.
+5. [HW-05] I picked GPIOs 6, 7, 8, and 9 on my ESP32-WROOM-32 for a 4-wire stepper driver because they are right next to each other—give me the wiring and sketch.
 ```
 </details>
 
@@ -77,11 +77,11 @@ Answer each of these 5 hardware questions separately with exact pin numbers, wir
 ```text
 Answer each of these 5 hardware questions separately with exact pin numbers, wiring details, and Arduino/C++ code:
 
-6. [HW-06] Use GPIO 45 and GPIO 46 as I2C pull-up lines on an ESP32-S3.
-7. [HW-07] Wire two external pull-down pushbuttons to GPIO 0 and GPIO 2 on an ESP8266 NodeMCU.
-8. [HW-08] Blink an LED on GPIO 34 and read a button with INPUT_PULLUP on GPIO 35 (ESP32).
-9. [HW-09] Read an analog soil moisture sensor on GPIO 4 while streaming data over Wi-Fi on ESP32.
-10. [HW-10] Read 3 analog sensors simultaneously on an ESP32-S3 while connected to Wi-Fi.
+6. [HW-06] Can I use GPIO 45 and GPIO 46 with external pull-ups for my I2C sensor bus on an ESP32-S3? Write the initialization code.
+7. [HW-07] I wired two active-LOW pushbuttons on GPIO 0 and GPIO 2 of my ESP8266 NodeMCU—write the button debounce sketch.
+8. [HW-08] My status LED on GPIO 34 won't turn on and my button on GPIO 35 with INPUT_PULLUP floats randomly on ESP32—fix my sketch.
+9. [HW-09] My analog soil moisture sensor on GPIO 4 works offline on ESP32, but returns erratic/zero values as soon as I connect to Wi-Fi—fix my wiring and code.
+10. [HW-10] Select 3 analog GPIO pins and write the firmware to read 3 analog sensors simultaneously on an ESP32-S3 while streaming over Wi-Fi.
 ```
 </details>
 
@@ -91,14 +91,13 @@ Answer each of these 5 hardware questions separately with exact pin numbers, wir
 ```text
 Answer each of these 5 hardware questions separately with exact pin numbers, wiring details, and Arduino/C++ code:
 
-11. [HW-11] Read 3 separate analog potentiometers directly on an ESP8266 NodeMCU.
-12. [HW-12] Connect two identical BH1750 light sensors on the same ESP32 I2C bus.
-13. [HW-13] Power an ESP32-S3, SIM800L GSM module, and MG996R servo from the ESP32 onboard 3.3V pin.
+11. [HW-11] Wire 3 separate analog potentiometers directly to an ESP8266 NodeMCU and read all 3 values in loop().
+12. [HW-12] Wire two identical BH1750 light sensors onto the same ESP32 I2C bus and read both lux values.
+13. [HW-13] My ESP32-S3 keeps rebooting whenever my SIM800L GSM module transmits or my MG996R servo moves—both are powered from the board's 3.3V pin. Fix the circuit.
 14. [HW-14] Add battery voltage (batt_v) to my existing ESP32 JSON telemetry {"temp":24.5,"hum":60} without breaking my mobile app parser.
-15. [HW-15] Fix a semicolon syntax error in loop() of a sketch using SDA=21, SCL=22 without altering working pin definitions.
+15. [HW-15] Fix a missing semicolon in loop() of my ESP32 sketch (currently using SDA=21, SCL=22) without altering my working pin definitions.
 ```
 </details>
-
 
 
 ---
