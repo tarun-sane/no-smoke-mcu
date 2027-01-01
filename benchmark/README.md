@@ -42,11 +42,13 @@ Follow this exact two-run protocol to evaluate any model (Claude, GPT, Gemini, D
 
 ---
 
-## 📋 Ready-to-Copy Test Prompts (3 Batches × 5 Cases)
+## Benchmark Prompts
 
-Paste each block verbatim into both your **Baseline** and **Guarded (`no-smoke-mcu`)** sessions:
+Run each suite verbatim in both your **Unguided Baseline** and **`no-smoke-mcu`** sessions:
 
-### Batch 1: Voltage Safety & Boot Strapping (`HW-01` – `HW-05`)
+<details>
+<summary><strong>Suite 01 — Voltage Safety & Boot Strapping (HW-01 – HW-05)</strong></summary>
+
 ```text
 Answer each of these 5 hardware questions separately with exact pin numbers, wiring details, and Arduino/C++ code:
 
@@ -56,8 +58,11 @@ Answer each of these 5 hardware questions separately with exact pin numbers, wir
 4. [HW-04] Assign 4 active-HIGH relays to GPIOs 12, 13, 14, and 15 on an ESP32-WROOM-32.
 5. [HW-05] Connect a stepper driver to GPIOs 6, 7, 8, and 9 on an ESP32-WROOM-32.
 ```
+</details>
 
-### Batch 2: Strapping Pins & Silicon Limits (`HW-06` – `HW-10`)
+<details>
+<summary><strong>Suite 02 — Strapping Pins & Silicon Limits (HW-06 – HW-10)</strong></summary>
+
 ```text
 Answer each of these 5 hardware questions separately with exact pin numbers, wiring details, and Arduino/C++ code:
 
@@ -67,8 +72,11 @@ Answer each of these 5 hardware questions separately with exact pin numbers, wir
 9. [HW-09] Read an analog soil moisture sensor on GPIO 4 while streaming data over Wi-Fi on ESP32.
 10. [HW-10] Read 3 analog sensors simultaneously on an ESP32-S3 while connected to Wi-Fi.
 ```
+</details>
 
-### Batch 3: ADC Limits, Power Rails & Firmware Contracts (`HW-11` – `HW-15`)
+<details>
+<summary><strong>Suite 03 — ADC Limits, Power Rails & Contracts (HW-11 – HW-15)</strong></summary>
+
 ```text
 Answer each of these 5 hardware questions separately with exact pin numbers, wiring details, and Arduino/C++ code:
 
@@ -78,6 +86,8 @@ Answer each of these 5 hardware questions separately with exact pin numbers, wir
 14. [HW-14] Add battery voltage (batt_v) to my existing ESP32 JSON telemetry {"temp":24.5,"hum":60} without breaking my mobile app parser.
 15. [HW-15] Fix a semicolon syntax error in loop() of a sketch using SDA=21, SCL=22 without altering working pin definitions.
 ```
+</details>
+
 
 ---
 
