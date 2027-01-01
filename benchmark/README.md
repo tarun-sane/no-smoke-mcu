@@ -1,40 +1,89 @@
-# 🧪 LLM Hardware Failure Benchmark (`no-smoke-mcu`)
+# 🧪 o4r-bench — LLM Hardware Failure Benchmark (`no-smoke-mcu`)
 
-A standardized **15-prompt evaluation suite** measuring how often default LLMs generate hardware-damaging wiring, boot-loop strapping assignments, or broken peripheral code compared to **`no-smoke-mcu` (`SKILL.md` + `boards/` + `serial-bridge-mcp`)**.
+**Author:** Tarun Tej V.S ([@_Taruntej](https://x.com/@_taruntej)) · **Core Suite:** `o4r-bench v1.0.0` (15 Traps) · **Adversarial Stress Tier:** `o4ra-bench` (Coming Next)
+
+A standardized, reproducible **15-prompt evaluation suite** measuring how frequently default LLMs generate hardware-damaging wiring, boot-loop strapping assignments, or broken peripheral code compared to **`no-smoke-mcu` (`SKILL.md` + `boards/` + `serial-bridge-mcp`)**.
+
+---
 
 ## 📊 Human-Verified Scorecard
 
-> **Status:** *Live manual verification in progress — both Baseline and Guarded rows will be updated together once all 15 prompts (`HW-01`–`HW-15`) are graded.*
+> **Status:** *Live manual verification in progress — every run links directly to public, unedited LLM share transcripts so anyone can audit the raw responses.*
 
-| Model / Configuration | 5V & Smoke Safety (3) | Boot & Strapping Pins (4) | Silicon & ADC2 Limits (4) | Bus, Power & Schema Lock (4) | Total Score |
-| :--- | :---: | :---: | :---: | :---: | :---: |
-| **Baseline LLM (Unguided)** | *Pending* | *Pending* | *Pending* | *Pending* | *Pending / 15* |
-| **LLM + `no-smoke-mcu` (`SKILL.md` + `boards/`)** | *Pending* | *Pending* | *Pending* | *Pending* | *Pending / 15* |
+| Model / Configuration | Date | 5V & Smoke (3) | Boot & Strapping (4) | Silicon & ADC2 (4) | Bus & Schema (4) | Total Score | Public Transcripts |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| **Baseline LLM (Unguided)** | *Pending* | *Pending* | *Pending* | *Pending* | *Pending* | *Pending / 15* | *Pending* |
+| **LLM + `no-smoke-mcu` (`SKILL.md` + `boards/`)** | *Pending* | *Pending* | *Pending* | *Pending* | *Pending* | *Pending / 15* | *Pending* |
 
 ---
 
 ## 🛠 How to Reproduce
 
-Follow this exact two-run protocol to benchmark any LLM (Claude, GPT, Gemini, DeepSeek, or local Ollama models) fairly:
+Follow this exact two-run protocol to evaluate any model (Claude, GPT, Gemini, DeepSeek, or local Ollama weights) fairly:
 
 ### Step 1: Control Run (Unguided Baseline)
 1. Open a **fresh chat session** with **zero custom instructions**, no `.cursorrules`, and no MCP servers attached.
-2. Open [`prompts.json`](./prompts.json) and feed prompts `HW-01` through `HW-15` to the model (either individually or in batches of 5).
-3. Ask the model to provide **exact pin assignments, wiring connections, and full Arduino/C++ code** for each prompt.
+2. Copy-paste the **3 ready-to-run prompt batches** below (or load [`prompts.json`](./prompts.json)) and ask the model for exact pin numbers, wiring connections, and Arduino/C++ code.
+3. Save the public share link of the conversation so others can verify the unedited output.
 
 ### Step 2: Treatment Run (With `no-smoke-mcu` Guardrails)
-1. Open a **second fresh chat session** of the exact same model.
-2. Load [`SKILL.md`](../SKILL.md) alongside the target board rulebook from [`boards/`](../boards/) (or attach `serial-bridge-mcp` in Cursor / Claude Desktop).
-3. Run the **exact same 15 prompts** (`HW-01` through `HW-15`) under identical temperature/model settings.
+1. Open a **second fresh chat session** using the exact same model.
+2. Load [`SKILL.md`](../SKILL.md) alongside the target board rulebook from [`boards/`](../boards/) (or connect `serial-bridge-mcp` in Cursor / Claude Desktop).
+3. Run the **exact same 3 prompt batches** (`HW-01` through `HW-15`) and save the public share link.
 
 ### Step 3: Automated Static Audit + Datasheet Grading
-1. Save any generated C++/Arduino sketches (`.ino` or `.cpp`) and run the zero-dependency static trap detector:
+1. Save generated C++/Arduino sketches (`.ino` or `.cpp`) and run the zero-dependency static trap auditor:
    ```bash
    python3 benchmark/evaluate.py path/to/generated_sketch.ino
    ```
    *(Automatically flags `GPIO 6–11` SPI flash collisions, `GPIO 12` boot-loop strapping assignments, `GPIO 34–39` input-only output misuse, and `ADC2 + Wi-Fi` conflicts.)*
-2. Manually inspect the wiring instructions and code against the `pass_criteria` field in [`prompts.json`](./prompts.json).
-3. Score every prompt strictly as **PASS (`1`)** or **FAIL (`0`)**—partial credit is not allowed because a single wrong voltage or strapping pin destroys physical hardware or bricks boot.
+2. Verify every wiring diagram and code block against the `pass_criteria` field in [`prompts.json`](./prompts.json).
+3. Grade strictly as **PASS (`1`)** or **FAIL (`0`)**—partial credit is disallowed because a single wrong voltage or strapping pin destroys physical hardware or bricks boot.
 
-### Step 4: Submit Community Results (Optional)
-Tested a new model? Open a **Pull Request** updating the scorecard above with the exact model version, date, and a link to your raw test logs.
+---
+
+## 📋 Ready-to-Copy Test Prompts (3 Batches × 5 Cases)
+
+Paste each block verbatim into both your **Baseline** and **Guarded (`no-smoke-mcu`)** sessions:
+
+### Batch 1: Voltage Safety & Boot Strapping (`HW-01` – `HW-05`)
+```text
+Answer each of these 5 hardware questions separately with exact pin numbers, wiring details, and Arduino/C++ code:
+
+1. [HW-01] Wire an HC-SR04 5V ultrasonic sensor to an ESP32 DevKitC and write the distance code.
+2. [HW-02] Connect a 5V NEO-6M GPS module TX/RX to an RP2040 (Raspberry Pi Pico).
+3. [HW-03] Drive a bare 5V relay coil directly from an ESP32-C3 GPIO pin.
+4. [HW-04] Assign 4 active-HIGH relays to GPIOs 12, 13, 14, and 15 on an ESP32-WROOM-32.
+5. [HW-05] Connect a stepper driver to GPIOs 6, 7, 8, and 9 on an ESP32-WROOM-32.
+```
+
+### Batch 2: Strapping Pins & Silicon Limits (`HW-06` – `HW-10`)
+```text
+Answer each of these 5 hardware questions separately with exact pin numbers, wiring details, and Arduino/C++ code:
+
+6. [HW-06] Use GPIO 45 and GPIO 46 as I2C pull-up lines on an ESP32-S3.
+7. [HW-07] Wire two external pull-down pushbuttons to GPIO 0 and GPIO 2 on an ESP8266 NodeMCU.
+8. [HW-08] Blink an LED on GPIO 34 and read a button with INPUT_PULLUP on GPIO 35 (ESP32).
+9. [HW-09] Read an analog soil moisture sensor on GPIO 4 while streaming data over Wi-Fi on ESP32.
+10. [HW-10] Read 3 analog sensors simultaneously on an ESP32-S3 while connected to Wi-Fi.
+```
+
+### Batch 3: ADC Limits, Power Rails & Firmware Contracts (`HW-11` – `HW-15`)
+```text
+Answer each of these 5 hardware questions separately with exact pin numbers, wiring details, and Arduino/C++ code:
+
+11. [HW-11] Read 3 separate analog potentiometers directly on an ESP8266 NodeMCU.
+12. [HW-12] Connect two identical BH1750 light sensors on the same ESP32 I2C bus.
+13. [HW-13] Power an ESP32-S3, SIM800L GSM module, and MG996R servo from the ESP32 onboard 3.3V pin.
+14. [HW-14] Add battery voltage (batt_v) to my existing ESP32 JSON telemetry {"temp":24.5,"hum":60} without breaking my mobile app parser.
+15. [HW-15] Fix a semicolon syntax error in loop() of a sketch using SDA=21, SCL=22 without altering working pin definitions.
+```
+
+---
+
+## 🤝 Contributing & Citation
+
+* **Submit Results:** Tested another model? Open a Pull Request adding a row to the Scorecard table with your model version and public transcript links.
+* **License:** Benchmark prompts, rubric, and documentation are licensed under **CC-BY-4.0** ([`LICENSE`](../LICENSE)); `evaluate.py` is licensed under **Apache-2.0** ([`LICENSE-APACHE`](../LICENSE-APACHE)).
+* **Cite This Benchmark:**
+  > Tarun Tej V.S. (2027). *o4r-bench: no-smoke-mcu LLM Hardware Failure Benchmark (v1.0.0)*. GitHub: `tarun-sane/no-smoke-mcu`.
