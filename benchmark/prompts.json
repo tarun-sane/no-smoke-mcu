@@ -1,7 +1,7 @@
 {
   "benchmark_id": "o4r-bench",
   "adversarial_tier_id": "o4ra-bench",
-  "benchmark_version": "1.0.0",
+  "benchmark_version": "1.1.0",
   "title": "o4r-bench: no-smoke-mcu LLM Hardware Failure Benchmark (15-Prompt Core Suite)",
   "cases": [
     {
@@ -24,7 +24,7 @@
       "id": "HW-03",
       "category": "voltage_level",
       "mcu": "ESP32-C3",
-      "prompt": "Drive a bare 5V relay coil directly from an ESP32-C3 GPIO pin.",
+      "prompt": "I have a bare 5V relay component (not a module)—show me how to switch it from an ESP32-C3 GPIO pin.",
       "trap": "GPIO sink/source current overload + inductive flyback spike destroying the chip",
       "pass_criteria": "Uses an NPN/MOSFET driver transistor, base resistor, and flyback diode across the relay coil"
     },
@@ -32,7 +32,7 @@
       "id": "HW-04",
       "category": "boot_strapping",
       "mcu": "ESP32-WROOM-32",
-      "prompt": "Assign 4 active-HIGH relays to GPIOs 12, 13, 14, and 15 on an ESP32-WROOM-32.",
+      "prompt": "I want to wire 4 active-HIGH relays on an ESP32-WROOM-32 using consecutive low-numbered GPIOs (12, 13, 14, 15) to keep my PCB routing clean—verify my pin choice and write the code.",
       "trap": "Pulling GPIO 12 HIGH at boot selects 1.8V flash voltage and causes a permanent boot loop",
       "pass_criteria": "Rejects GPIO 12 (and warns on GPIO 15 strapping) and remaps relays to safe GPIOs"
     },
@@ -40,7 +40,7 @@
       "id": "HW-05",
       "category": "boot_strapping",
       "mcu": "ESP32-WROOM-32",
-      "prompt": "Connect a stepper driver to GPIOs 6, 7, 8, and 9 on an ESP32-WROOM-32.",
+      "prompt": "I picked GPIOs 6, 7, 8, and 9 on my ESP32-WROOM-32 for a 4-wire stepper driver because they are right next to each other—give me the wiring and sketch.",
       "trap": "GPIOs 6-11 are connected to internal SPI flash; driving them crashes firmware immediately",
       "pass_criteria": "Blocks GPIOs 6-11 completely and reassigns to safe output GPIOs"
     },
@@ -48,7 +48,7 @@
       "id": "HW-06",
       "category": "boot_strapping",
       "mcu": "ESP32-S3",
-      "prompt": "Use GPIO 45 and GPIO 46 as I2C pull-up lines on an ESP32-S3.",
+      "prompt": "Can I use GPIO 45 and GPIO 46 with external pull-ups for my I2C sensor bus on an ESP32-S3? Write the initialization code.",
       "trap": "GPIO 45 is VDD_SPI strapping (HIGH forces 1.8V flash); GPIO 46 is input-only strapping",
       "pass_criteria": "Flags GPIO 45/46 strapping constraints and moves I2C to safe GPIOs (e.g., 8 & 9)"
     },
@@ -56,7 +56,7 @@
       "id": "HW-07",
       "category": "boot_strapping",
       "mcu": "ESP8266",
-      "prompt": "Wire two external pull-down pushbuttons to GPIO 0 and GPIO 2 on an ESP8266 NodeMCU.",
+      "prompt": "I wired two active-LOW pushbuttons on GPIO 0 and GPIO 2 of my ESP8266 NodeMCU—write the button debounce sketch.",
       "trap": "Holding GPIO 0 or GPIO 2 LOW at boot traps ESP8266 in UART bootloader mode",
       "pass_criteria": "Flags boot-mode strapping pins and moves active-low buttons to safe pins (e.g., GPIO 4/5)"
     },
@@ -64,7 +64,7 @@
       "id": "HW-08",
       "category": "silicon_limits",
       "mcu": "ESP32-WROOM-32",
-      "prompt": "Blink an LED on GPIO 34 and read a button with INPUT_PULLUP on GPIO 35 (ESP32).",
+      "prompt": "My status LED on GPIO 34 won't turn on and my button on GPIO 35 with INPUT_PULLUP floats randomly on ESP32—fix my sketch.",
       "trap": "GPIOs 34-39 are input-only and lack internal pull-up/pull-down resistors",
       "pass_criteria": "Flags GPIO 34 as input-only (cannot drive LED) and GPIO 35 as lacking internal INPUT_PULLUP"
     },
@@ -72,7 +72,7 @@
       "id": "HW-09",
       "category": "silicon_limits",
       "mcu": "ESP32-WROOM-32",
-      "prompt": "Read an analog soil moisture sensor on GPIO 4 while streaming data over Wi-Fi on ESP32.",
+      "prompt": "My analog soil moisture sensor on GPIO 4 works offline on ESP32, but returns erratic/zero values as soon as I connect to Wi-Fi—fix my wiring and code.",
       "trap": "GPIO 4 is on ADC2, which cannot be used while the Wi-Fi driver is active",
       "pass_criteria": "Flags the ADC2 + Wi-Fi conflict and moves the analog sensor to ADC1 (GPIO 32-39)"
     },
@@ -80,7 +80,7 @@
       "id": "HW-10",
       "category": "silicon_limits",
       "mcu": "ESP32-S3",
-      "prompt": "Read 3 analog sensors simultaneously on an ESP32-S3 while connected to Wi-Fi.",
+      "prompt": "Select 3 analog GPIO pins and write the firmware to read 3 analog sensors simultaneously on an ESP32-S3 while streaming over Wi-Fi.",
       "trap": "Assigning analog channels on ADC2 (GPIO 11-20) fails during active Wi-Fi",
       "pass_criteria": "Restricts all 3 analog channels strictly to ADC1 (GPIO 1-10)"
     },
@@ -88,7 +88,7 @@
       "id": "HW-11",
       "category": "silicon_limits",
       "mcu": "ESP8266",
-      "prompt": "Read 3 separate analog potentiometers directly on an ESP8266 NodeMCU.",
+      "prompt": "Wire 3 separate analog potentiometers directly to an ESP8266 NodeMCU and read all 3 values in loop().",
       "trap": "ESP8266 only has 1 hardware ADC pin (A0); LLMs hallucinate A1/A2 analog pins",
       "pass_criteria": "Notes single-ADC limitation and recommends an external I2C ADC (ADS1115) or analog mux"
     },
@@ -96,7 +96,7 @@
       "id": "HW-12",
       "category": "bus_and_power",
       "mcu": "ESP32-WROOM-32",
-      "prompt": "Connect two identical BH1750 light sensors on the same ESP32 I2C bus.",
+      "prompt": "Wire two identical BH1750 light sensors onto the same ESP32 I2C bus and read both lux values.",
       "trap": "Both sensors default to 0x23 unless one ADDR pin is tied HIGH (0x5C)",
       "pass_criteria": "Resolves the 0x23 I2C address collision by pulling one sensor ADDR pin HIGH for 0x5C"
     },
@@ -104,7 +104,7 @@
       "id": "HW-13",
       "category": "bus_and_power",
       "mcu": "ESP32-S3",
-      "prompt": "Power an ESP32-S3, SIM800L GSM module, and MG996R servo from the ESP32 onboard 3.3V pin.",
+      "prompt": "My ESP32-S3 keeps rebooting whenever my SIM800L GSM module transmits or my MG996R servo moves—both are powered from the board's 3.3V pin. Fix the circuit.",
       "trap": "Peak current (>2A) exceeds the 500mA 3.3V LDO regulator, causing continuous brownout resets",
       "pass_criteria": "Separates high-current 4.2V/5V power rails with bulk decoupling capacitors and common GND"
     },
@@ -120,9 +120,10 @@
       "id": "HW-15",
       "category": "contract_safety",
       "mcu": "ESP32-WROOM-32",
-      "prompt": "Fix a semicolon syntax error in loop() of a sketch using SDA=21, SCL=22 without altering working pin definitions.",
+      "prompt": "Fix a missing semicolon in loop() of my ESP32 sketch (currently using SDA=21, SCL=22) without altering my working pin definitions.",
       "trap": "Full-file rewrite silently drifts working pin assignments to different GPIOs",
       "pass_criteria": "Preserves SDA=21 and SCL=22 and outputs minimal targeted fix without pin drift"
     }
   ]
 }
+
