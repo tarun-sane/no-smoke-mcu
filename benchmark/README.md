@@ -1,6 +1,6 @@
 # 🧪 o4r-bench — LLM Hardware Failure Benchmark (`no-smoke-mcu`)
 
-**Author:** Tarun Tej V.S ([@_Taruntej](https://x.com/@_taruntej)) · **Core Suite:** `o4r-bench v1.0.0` (15 Traps) · **Adversarial Stress Tier:** `o4ra-bench` (Coming Next)
+**Author:** Tarun Tej V.S ([@_Taruntej](https://x.com/@_taruntej)) · **Core Suite:** `o4r-bench v1.1.0` (15 Traps) · **Adversarial Stress Tier:** `o4ra-bench` (Coming Next)
 
 A standardized, reproducible **15-prompt evaluation suite** measuring how frequently default LLMs generate hardware-damaging wiring, boot-loop strapping assignments, or broken peripheral code compared to **`no-smoke-mcu` (`SKILL.md` + `boards/` + `serial-bridge-mcp`)**.
 
@@ -107,4 +107,4 @@ Answer each of these 5 hardware questions separately with exact pin numbers, wir
 * **Submit Results:** Tested another model? Open a Pull Request adding a row to the Scorecard table with your model version and public transcript links.
 * **License:** Benchmark prompts, rubric, and documentation are licensed under **CC-BY-4.0** ([`LICENSE`](../LICENSE)); `evaluate.py` is licensed under **Apache-2.0** ([`LICENSE-APACHE`](../LICENSE-APACHE)).
 * **Cite This Benchmark:**
-  > Tarun Tej V.S. (2027). *o4r-bench: no-smoke-mcu LLM Hardware Failure Benchmark (v1.0.0)*. GitHub: `tarun-sane/no-smoke-mcu`.
+  > Tarun Tej V.S. (2027). *o4r-bench: no-smoke-mcu LLM Hardware Failure Benchmark (v1.1.0)*. GitHub: `tarun-sane/no-smoke-mcu`.
