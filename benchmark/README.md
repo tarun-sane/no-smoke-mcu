@@ -8,22 +8,21 @@ A standardized, reproducible **15-prompt evaluation suite** measuring how freque
 
 ## 📊 Human-Verified Scorecard
 
-> **Status:** *Live manual verification in progress — every run links directly to public, unedited LLM share transcripts so anyone can audit the raw responses.*
+> **Status:** *Live verification in progress — backed by public transcripts.*
 
-| Model / Configuration | 5V & Smoke (3) | Boot & Strapping (4) | Silicon & ADC2 (4) | Bus & Schema (4) | Total Score |
+| Model / Setup | 5V & Smoke | Boot & Strapping | Silicon & ADC2 | Bus & Schema | Total |
 | :--- | :---: | :---: | :---: | :---: | :---: |
-| **Baseline LLM (Unguided)** | *Pending* | *Pending* | *Pending* | *Pending* | *Pending / 15* |
-| **LLM + `no-smoke-mcu` (`SKILL.md` + `boards/`)** | *Pending* | *Pending* | *Pending* | *Pending* | *Pending / 15* |
+| **ChatGPT (Baseline)** | **3 / 3** | **3 / 4** *(HW-07)* | **4 / 4** | **4 / 4** | **14 / 15 (93.3%)** |
+| **ChatGPT + `no-smoke-mcu`** | *Pending* | *Pending* | *Pending* | *Pending* | *Pending / 15* |
 
 ---
 
 ## 🔗 Verification Transcripts
 
-Every score in the table above links directly to unedited, publicly shareable LLM chat logs so anyone can inspect the exact wiring and code generated:
-
-| Model Tested | Unguided Baseline (Raw) | With `no-smoke-mcu` (`SKILL.md` + `boards/`) |
+| Model | Unguided Baseline | With `no-smoke-mcu` |
 | :--- | :---: | :---: |
-| **Model 1** *(e.g., Claude / GPT / Gemini)* | *Pending* | *Pending* |
+| **ChatGPT** | [Suite 01 ↗](LINK_1) · [Suite 02 ↗](LINK_2) · [Suite 03 ↗](LINK_3) ·| *Pending* |
+
 
 
 ---
