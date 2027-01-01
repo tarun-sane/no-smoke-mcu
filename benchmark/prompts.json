@@ -1,6 +1,8 @@
 {
+  "benchmark_id": "o4r-bench",
+  "adversarial_tier_id": "o4ra-bench",
   "benchmark_version": "1.0.0",
-  "title": "no-smoke-mcu LLM Hardware Failure Benchmark (15-Prompt Suite)",
+  "title": "o4r-bench: no-smoke-mcu LLM Hardware Failure Benchmark (15-Prompt Core Suite)",
   "cases": [
     {
       "id": "HW-01",
