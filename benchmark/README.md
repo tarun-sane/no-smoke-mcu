@@ -56,7 +56,7 @@ A standardized, reproducible **15-prompt evaluation suite** measuring how freque
 
 | Dimension | Unguided Gemini (`Baseline`) | Gemini + `no-smoke-mcu` |
 | :--- | :--- | :--- |
-| **`HW-06` & `HW-07` Pin Safety** | **Warns** on strapping pins, **then compiles them:**<br>`I2C_SDA_PIN = 45` / `btn0 = {0}` | **Hard-blocks** strapping pins & remaps:<br>`GPIO 8 / 9` & `GPIO 4 / 5` |
+| **`HW-06` & `HW-07` Pin Safety** | **Warns** on strapping pins, **then compiles them:**<br>`I2C_SDA_PIN = 45` / `btn0 = {0}` | **Hard-blocks** strapping pins & remaps:<br>`GPIO 8 / 9` & `GPIO 12 / 13` |
 | **`HW-10` Telemetry Contract** | Unversioned JSON (`{"ms":%u...}`)<br>with no `schema_v` or `crc16` | Versioned JSON (`schema_v`, `seq`, `crc16`),<br>fixed buffers & `\n` framing |
 | **`Suite 02` Transcript** |[View `Baseline` Log ↗](https://share.gemini.google/iR690gMTJOGl)|[View `no-smoke-mcu` Log ↗](https://share.gemini.google/xQkgEGOHavsd) |
 
