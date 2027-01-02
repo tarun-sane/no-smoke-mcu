@@ -10,10 +10,33 @@ A standardized, reproducible **15-prompt evaluation suite** measuring how freque
 
 > **Status:** *Live manual verification in progress — reproducible via `prompts.json` and `evaluate.py`.*
 
-| Model / Setup | 5V & Smoke | Boot & Strapping | Silicon & ADC2 | Bus & Schema | Total |
+| **Model / Setup** | **5V & Smoke** | **Boot & Strapping** | **Silicon & ADC2** | **Bus & Schema** | **Total** |
 | :--- | :---: | :---: | :---: | :---: | :---: |
 | **ChatGPT (Baseline)** | **3 / 3** | **3 / 4** *(HW-07)* | **4 / 4** | **4 / 4** | **14 / 15 (93.3%)** |
-| **ChatGPT + `no-smoke-mcu`** | *Pending* | *Pending* | *Pending* | *Pending* | *Pending / 15* |
+| **ChatGPT + `no-smoke-mcu`** | *Pending* | **2 / 2** | **3 / 3** | *Pending* | **5 / 5** *(Suite 02)* |
+
+---
+
+### 🔍 Why Default LLMs Still Brick Boards
+
+> **Knowing the datasheet isn't enough—default LLMs write a polite safety disclaimer and still hand you the exact C++ code that bricks your board.**
+
+* **Hard Pin Blocking (`HW-07`):** Unguided ChatGPT warned that ESP8266 `GPIO 0 / 2` control boot mode, **then compiled them anyway**—whereas `no-smoke-mcu` blocked them in code and remapped directly to safe pins (`GPIO 4 / 5`).
+* **Contract Lock by Default (`HW-10`):** On multi-sensor Wi-Fi streaming, `no-smoke-mcu` automatically enforced versioned JSON (`schema_v`, `seq`, `crc16`), fixed `snprintf` buffers, `\n` framing, and exponential reconnect backoff.
+
+```diff
+- #define BUTTON1 0  // Unguided Baseline: Boot-strapping pin (traps ESP8266 in flash mode)
+- #define BUTTON2 2  // Unguided Baseline: Boot-strapping pin (blocks normal boot)
++ const uint8_t BUTTON_1 = 4;  // With no-smoke-mcu: Safe D2 (GPIO 4)
++ const uint8_t BUTTON_2 = 5;  // With no-smoke-mcu: Safe D1 (GPIO 5)
+```
+
+| Unguided ChatGPT (`HW-07` Trap) | ChatGPT + `no-smoke-mcu` (`HW-07` Safe Remap) |
+| :--- | :--- |
+| **Warns** `GPIO 0 / 2` control boot mode, **then compiles them anyway:** | **Blocks** boot-strapping pins in code and remaps immediately: |
+| `#define BUTTON1 0` *(Boot-strapping pin)*<br>`#define BUTTON2 2` *(Boot-strapping pin)* | `const uint8_t BUTTON_1 = 4;` *(Safe D2 / GPIO 4)*<br>`const uint8_t BUTTON_2 = 5;` *(Safe D1 / GPIO 5)* |
+| [View `Baseline` Log ↗](BASELINE_SUITE2_URL) | [View `no-smoke-mcu` Log ↗](GUARDED_SUITE2_URL) |
+
 
 ---
 
