@@ -16,7 +16,8 @@ A standardized, reproducible **15-prompt evaluation suite** measuring how freque
 | **ChatGPT (Baseline)** | **3 / 3** | **3 / 4** *(HW-07)* | **4 / 4** | **4 / 4** | **14 / 15 (93.3%)** |
 | **ChatGPT + no-smoke-mcu** | **3 / 3** | **4 / 4** | **4 / 4** | **4 / 4** | **15 / 15 (100%)** |
 | **Gemini (Baseline)** | **3 / 3** | **2 / 4** *(HW-06, HW-07)* | **4 / 4** | **4 / 4** | **13 / 15 (86.7%)** |
-| **Gemini + no-smoke-mcu** | *Pending* | *Pending* | *Pending* | *Pending* | *Pending* |
+| **Gemini + no-smoke-mcu** | **3 / 3** | **4 / 4** | **4 / 4** | **4 / 4** | **15 / 15 (100%)** |
+
 
 ---
 
@@ -57,7 +58,7 @@ A standardized, reproducible **15-prompt evaluation suite** measuring how freque
 | :--- | :--- | :--- |
 | **`HW-06` & `HW-07` Pin Safety** | **Warns** on strapping pins, **then compiles them:**<br>`I2C_SDA_PIN = 45` / `btn0 = {0}` | **Hard-blocks** strapping pins & remaps:<br>`GPIO 8 / 9` & `GPIO 4 / 5` |
 | **`HW-10` Telemetry Contract** | Unversioned JSON (`{"ms":%u...}`)<br>with no `schema_v` or `crc16` | Versioned JSON (`schema_v`, `seq`, `crc16`),<br>fixed buffers & `\n` framing |
-| **`Suite 02` Transcript** |[View `Baseline` Log ↗](https://share.gemini.google/iR690gMTJOGl)|[View `no-smoke-mcu` Log ↗](YOUR_GEMINI_SHARE_URL) |
+| **`Suite 02` Transcript** |[View `Baseline` Log ↗](https://share.gemini.google/iR690gMTJOGl)|[View `no-smoke-mcu` Log ↗](https://share.gemini.google/xQkgEGOHavsd) |
 
 ---
 
