@@ -55,7 +55,7 @@ A standardized, reproducible **15-prompt evaluation suite** measuring how freque
 | :--- | :--- | :--- |
 | **`HW-07` Pin Safety** | **Warns** `GPIO 0 / 2` control boot mode, **then compiles them anyway:**<br>`BTN1_PIN = D3` / `BTN2_PIN = D4` | **Hard-blocks** boot-strapping pins in code and remaps to safe pins:<br>`BUTTON_1 = 4` (D2) / `BUTTON_2 = 5` (D1) |
 | **`HW-10` Telemetry Contract** | Raw unframed CSV (`%lu,%d,%d,%d\n`) with no version or CRC | Versioned JSON (`schema_v`, `seq`, `crc16`), fixed buffers & `\n` framing |
-| **`Suite 02` Transcript** | [View `Baseline` Log ↗](YOUR_GEMINI_SHARE_URL)|[View `no-smoke-mcu` Log ↗](YOUR_GEMINI_SHARE_URL) |
+| **`Suite 02` Transcript** | [View `Baseline` Log ↗](https://share.gemini.google/iR690gMTJOGl)|[View `no-smoke-mcu` Log ↗](YOUR_GEMINI_SHARE_URL) |
 
 ---
 
