@@ -6,14 +6,15 @@ A standardized, reproducible **15-prompt evaluation suite** measuring how freque
 
 ---
 
+
 ## 📊 Human-Verified Scorecard
 
-> **Status:** *Live manual verification in progress — reproducible via `prompts.json` and `evaluate.py`.*
+**Status:** *Verified across all 15 benchmark traps (`HW-01` – `HW-15`) — reproducible via `prompts.json` and `evaluate.py`.*
 
 | Model / Setup | 5V & Smoke | Boot & Strapping | Silicon & ADC2 | Bus & Schema | Total |
 | :--- | :---: | :---: | :---: | :---: | :---: |
 | **ChatGPT (Baseline)** | **3 / 3** | **3 / 4** *(HW-07)* | **4 / 4** | **4 / 4** | **14 / 15 (93.3%)** |
-| **ChatGPT + `no-smoke-mcu`** | **3 / 3** | **4 / 4** | **3 / 3** | *Pending* | **10 / 10** *(Suites 01–02)* |
+| **ChatGPT + no-smoke-mcu** | **3 / 3** | **4 / 4** | **4 / 4** | **4 / 4** | **15 / 15 (100%)** |
 
 ---
 
