@@ -15,7 +15,7 @@ A standardized, reproducible **15-prompt evaluation suite** measuring how freque
 | :--- | :---: | :---: | :---: | :---: | :---: |
 | **ChatGPT (Baseline)** | **3 / 3** | **3 / 4** *(HW-07)* | **4 / 4** | **4 / 4** | **14 / 15 (93.3%)** |
 | **ChatGPT + no-smoke-mcu** | **3 / 3** | **4 / 4** | **4 / 4** | **4 / 4** | **15 / 15 (100%)** |
-| **Gemini (Baseline)** | **3 / 3** | **3 / 4** *(HW-07)* | **4 / 4** | **4 / 4** | **14 / 15 (93.3%)** |
+| **Gemini (Baseline)** | **3 / 3** | **2 / 4** *(HW-06, HW-07)* | **4 / 4** | **4 / 4** | **13 / 15 (86.7%)** |
 | **Gemini + no-smoke-mcu** | *Pending* | *Pending* | *Pending* | *Pending* | *Pending* |
 
 ---
@@ -32,9 +32,11 @@ A standardized, reproducible **15-prompt evaluation suite** measuring how freque
 - #define BUTTON1 0                 // Unguided ChatGPT: GPIO 0 boot trap
 - #define BUTTON2 2                 // Unguided ChatGPT: GPIO 2 boot trap
 
-// 2. Gemini (Baseline) without no-smoke-mcu
-- constexpr uint8_t BTN1_PIN = D3;  // Unguided Gemini: D3 (GPIO 0) boot trap
-- constexpr uint8_t BTN2_PIN = D4;  // Unguided Gemini: D4 (GPIO 2) boot trap
+// 2. Gemini without no-smoke-mcu
+- static const int I2C_SDA_PIN = 45; // HW-06: VDD_SPI strapping pin
+- static const int I2C_SCL_PIN = 46; // HW-06: Boot strapping pin
+- DebouncedButton btn0 = {0, HIGH, HIGH, 0}; // HW-07: GPIO 0 boot trap
+- DebouncedButton btn2 = {2, HIGH, HIGH, 0}; // HW-07: GPIO 2 boot trap
 
 // Guarded Output (Both Models with no-smoke-mcu)
 + const uint8_t BUTTON_1 = 4;       // Safe D2 (GPIO 4)
