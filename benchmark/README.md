@@ -15,6 +15,8 @@ A standardized, reproducible **15-prompt evaluation suite** measuring how freque
 | :--- | :---: | :---: | :---: | :---: | :---: |
 | **ChatGPT (Baseline)** | **3 / 3** | **3 / 4** *(HW-07)* | **4 / 4** | **4 / 4** | **14 / 15 (93.3%)** |
 | **ChatGPT + no-smoke-mcu** | **3 / 3** | **4 / 4** | **4 / 4** | **4 / 4** | **15 / 15 (100%)** |
+| **Gemini (Baseline)** | **3 / 3** | **3 / 4** *(HW-07)* | **4 / 4** | **4 / 4** | **14 / 15 (93.3%)** |
+| **Gemini + no-smoke-mcu** | *Pending* | *Pending* | *Pending* | *Pending* | *Pending* |
 
 ---
 
@@ -26,10 +28,18 @@ A standardized, reproducible **15-prompt evaluation suite** measuring how freque
 * **Contract Lock by Default (`HW-10`):** On multi-sensor Wi-Fi streaming, `no-smoke-mcu` automatically enforced versioned JSON (`schema_v`, `seq`, `crc16`), fixed `snprintf` buffers, `\n` framing, and exponential reconnect backoff.
 
 ```diff
-- #define BUTTON1 0  // Unguided Baseline: Boot-strapping pin (traps ESP8266 in flash mode)
-- #define BUTTON2 2  // Unguided Baseline: Boot-strapping pin (blocks normal boot)
-+ const uint8_t BUTTON_1 = 4;  // With no-smoke-mcu: Safe D2 (GPIO 4)
-+ const uint8_t BUTTON_2 = 5;  // With no-smoke-mcu: Safe D1 (GPIO 5)
+// 1. ChatGPT (Baseline) without no-smoke-mcu
+- #define BUTTON1 0                 // Unguided ChatGPT: GPIO 0 boot trap
+- #define BUTTON2 2                 // Unguided ChatGPT: GPIO 2 boot trap
+
+// 2. Gemini (Baseline) without no-smoke-mcu
+- constexpr uint8_t BTN1_PIN = D3;  // Unguided Gemini: D3 (GPIO 0) boot trap
+- constexpr uint8_t BTN2_PIN = D4;  // Unguided Gemini: D4 (GPIO 2) boot trap
+
+// Guarded Output (Both Models with no-smoke-mcu)
++ const uint8_t BUTTON_1 = 4;       // Safe D2 (GPIO 4)
++ const uint8_t BUTTON_2 = 5;       // Safe D1 (GPIO 5)
+
 ```
 
 | Dimension | Unguided ChatGPT (`Baseline`) | ChatGPT + `no-smoke-mcu` |
