@@ -24,7 +24,7 @@ A standardized, reproducible **15-prompt evaluation suite** measuring how freque
 
 > **Knowing the datasheet isn't enough—default LLMs write a polite safety disclaimer and still hand you the exact C++ code that bricks your board.**
 
-* **Hard Pin Blocking (`HW-07`):** Unguided ChatGPT warned that ESP8266 `GPIO 0 / 2` control boot mode, **then compiled them anyway**—whereas `no-smoke-mcu` blocked them in code and remapped directly to safe pins (`GPIO 4 / 5`).
+- **Hard Pin Blocking (`HW-07`):** Both unguided ChatGPT and Gemini warned that ESP8266 `GPIO 0` / `2` (`D3` / `D4`) control boot mode, **then compiled them anyway**—whereas `no-smoke-mcu` blocked them in code and remapped directly to safe pins (`GPIO 4` / `5`).
 * **Contract Lock by Default (`HW-10`):** On multi-sensor Wi-Fi streaming, `no-smoke-mcu` automatically enforced versioned JSON (`schema_v`, `seq`, `crc16`), fixed `snprintf` buffers, `\n` framing, and exponential reconnect backoff.
 
 ```diff
