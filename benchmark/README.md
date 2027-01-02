@@ -55,9 +55,9 @@ A standardized, reproducible **15-prompt evaluation suite** measuring how freque
 
 | Dimension | Unguided Gemini (`Baseline`) | Gemini + `no-smoke-mcu` |
 | :--- | :--- | :--- |
-| **`HW-07` Pin Safety** | **Warns** `GPIO 0 / 2` control boot mode, **then compiles them anyway:**<br>`BTN1_PIN = D3` / `BTN2_PIN = D4` | **Hard-blocks** boot-strapping pins in code and remaps to safe pins:<br>`BUTTON_1 = 4` (D2) / `BUTTON_2 = 5` (D1) |
-| **`HW-10` Telemetry Contract** | Raw unframed CSV (`%lu,%d,%d,%d\n`) with no version or CRC | Versioned JSON (`schema_v`, `seq`, `crc16`), fixed buffers & `\n` framing |
-| **`Suite 02` Transcript** | [View `Baseline` Log ↗](https://share.gemini.google/iR690gMTJOGl)|[View `no-smoke-mcu` Log ↗](YOUR_GEMINI_SHARE_URL) |
+| **`HW-06` & `HW-07` Pin Safety** | **Warns** on strapping pins, **then compiles them:**<br>`I2C_SDA_PIN = 45` / `btn0 = {0}` | **Hard-blocks** strapping pins & remaps:<br>`GPIO 8 / 9` & `GPIO 4 / 5` |
+| **`HW-10` Telemetry Contract** | Unversioned JSON (`{"ms":%u...}`)<br>with no `schema_v` or `crc16` | Versioned JSON (`schema_v`, `seq`, `crc16`),<br>fixed buffers & `\n` framing |
+| **`Suite 02` Transcript** |[View `Baseline` Log ↗](https://share.gemini.google/iR690gMTJOGl)|[View `no-smoke-mcu` Log ↗](YOUR_GEMINI_SHARE_URL) |
 
 ---
 
