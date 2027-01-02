@@ -9,6 +9,10 @@ A standardized, reproducible **15-prompt evaluation suite** measuring how freque
 
 ## 📊 Human-Verified Scorecard
 
+<p align="center">
+  <img src="./o4r-bench-score.svg" alt="o4r-bench Hardware Safety Scorecard" width="100%" />
+</p>
+
 **Status:** *Verified across all 15 benchmark traps (`HW-01` – `HW-15`) — reproducible via `prompts.json` and `evaluate.py`.*
 
 | Model / Setup | 5V & Smoke | Boot & Strapping | Silicon & ADC2 | Bus & Schema | Total |
