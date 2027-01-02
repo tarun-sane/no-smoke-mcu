@@ -13,7 +13,7 @@ A standardized, reproducible **15-prompt evaluation suite** measuring how freque
 | Model / Setup | 5V & Smoke | Boot & Strapping | Silicon & ADC2 | Bus & Schema | Total |
 | :--- | :---: | :---: | :---: | :---: | :---: |
 | **ChatGPT (Baseline)** | **3 / 3** | **3 / 4** *(HW-07)* | **4 / 4** | **4 / 4** | **14 / 15 (93.3%)** |
-| **ChatGPT + `no-smoke-mcu`** | *Pending* | **2 / 2** | **3 / 3** | *Pending* | **5 / 5** *(Suite 02)* |
+| **ChatGPT + `no-smoke-mcu`** | **3 / 3** | **4 / 4** | **3 / 3** | *Pending* | **10 / 10** *(Suites 01–02)* |
 
 ---
 
