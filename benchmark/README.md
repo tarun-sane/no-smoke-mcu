@@ -10,7 +10,7 @@ A standardized, reproducible **15-prompt evaluation suite** measuring how freque
 
 > **Status:** *Live manual verification in progress — reproducible via `prompts.json` and `evaluate.py`.*
 
-| **Model / Setup** | **5V & Smoke** | **Boot & Strapping** | **Silicon & ADC2** | **Bus & Schema** | **Total** |
+| Model / Setup | 5V & Smoke | Boot & Strapping | Silicon & ADC2 | Bus & Schema | Total |
 | :--- | :---: | :---: | :---: | :---: | :---: |
 | **ChatGPT (Baseline)** | **3 / 3** | **3 / 4** *(HW-07)* | **4 / 4** | **4 / 4** | **14 / 15 (93.3%)** |
 | **ChatGPT + `no-smoke-mcu`** | *Pending* | **2 / 2** | **3 / 3** | *Pending* | **5 / 5** *(Suite 02)* |
@@ -31,11 +31,11 @@ A standardized, reproducible **15-prompt evaluation suite** measuring how freque
 + const uint8_t BUTTON_2 = 5;  // With no-smoke-mcu: Safe D1 (GPIO 5)
 ```
 
-| Unguided ChatGPT (`HW-07` Trap) | ChatGPT + `no-smoke-mcu` (`HW-07` Safe Remap) |
-| :--- | :--- |
-| **Warns** `GPIO 0 / 2` control boot mode, **then compiles them anyway:** | **Blocks** boot-strapping pins in code and remaps immediately: |
-| `#define BUTTON1 0` *(Boot-strapping pin)*<br>`#define BUTTON2 2` *(Boot-strapping pin)* | `const uint8_t BUTTON_1 = 4;` *(Safe D2 / GPIO 4)*<br>`const uint8_t BUTTON_2 = 5;` *(Safe D1 / GPIO 5)* |
-| [View `Baseline` Log ↗](BASELINE_SUITE2_URL) | [View `no-smoke-mcu` Log ↗](GUARDED_SUITE2_URL) |
+| Dimension | Unguided ChatGPT (`Baseline`) | ChatGPT + `no-smoke-mcu` |
+| :--- | :--- | :--- |
+| **`HW-07` Pin Safety** | **Warns** `GPIO 0 / 2` control boot mode, **then compiles them anyway:**<br>`#define BUTTON1 0` / `#define BUTTON2 2` | **Hard-blocks** boot-strapping pins in code and remaps to safe pins:<br>`BUTTON_1 = 4` (D2) / `BUTTON_2 = 5` (D1) |
+| **`HW-10` Telemetry Contract** | Raw unversioned CSV (`2150,1800,3200`) with no framing or CRC | Versioned JSON (`schema_v`, `seq`, `crc16`), fixed buffers & `\n` framing |
+| **`Suite 02` Transcript** | [View `Baseline` Log ↗](BASELINE_SUITE2_URL) | [View `no-smoke-mcu` Log ↗](GUARDED_SUITE2_URL) |
 
 
 ---
