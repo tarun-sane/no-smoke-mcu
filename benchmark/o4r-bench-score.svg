@@ -1,0 +1,147 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 620" width="1120" height="620">
+  <rect width="1120" height="620" fill="#FAFAFA" rx="12" />
+
+  <!-- Header -->
+  <text x="64" y="64" font-family="Georgia, 'Times New Roman', serif" font-size="28" font-weight="bold" fill="#18181B">o4r-bench v1.1.0 — Hardware Safety &amp; Contract Compliance</text>
+  <text x="64" y="96" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15" fill="#52525B">Pass rate across 15 real-world MCU traps (HW-01 to HW-15) comparing unguided models vs. no-smoke-mcu</text>
+
+  <!-- Legend -->
+  <g transform="translate(64, 128)" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" fill="#27272A">
+    <rect x="0" y="0" width="16" height="16" rx="3" fill="#E6E1D6" stroke="#C8C1B3" stroke-width="1" />
+    <text x="24" y="13">ChatGPT (Baseline)</text>
+
+    <rect x="175" y="0" width="16" height="16" rx="3" fill="#A9C6F5" stroke="#84ACEC" stroke-width="1" />
+    <text x="199" y="13">ChatGPT + no-smoke-mcu</text>
+
+    <rect x="395" y="0" width="16" height="16" rx="3" fill="#C9C2B6" stroke="#ABA396" stroke-width="1" />
+    <text x="419" y="13">Gemini (Baseline)</text>
+
+    <rect x="560" y="0" width="16" height="16" rx="3" fill="#6E9EEB" stroke="#4D83DC" stroke-width="1" />
+    <text x="584" y="13">Gemini + no-smoke-mcu</text>
+  </g>
+
+  <!-- Highlight Box for Overall Suite -->
+  <rect x="115" y="175" width="186" height="335" rx="8" fill="#F2F0EB" stroke="#E4E0D8" stroke-width="1" />
+
+  <!-- Horizontal Gridlines (y=460 is 0%, y=200 is 100%, height=260px) -->
+  <g stroke="#E4E4E7" stroke-width="1" stroke-dasharray="4,4">
+    <line x1="104" y1="200" x2="1064" y2="200" />
+    <line x1="104" y1="265" x2="1064" y2="265" />
+    <line x1="104" y1="330" x2="1064" y2="330" />
+    <line x1="104" y1="395" x2="1064" y2="395" />
+  </g>
+  <line x1="104" y1="460" x2="1064" y2="460" stroke="#A1A1AA" stroke-width="1.5" />
+
+  <!-- Y-Axis Labels -->
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" fill="#71717A" text-anchor="end">
+    <text x="92" y="204">100%</text>
+    <text x="92" y="269">75%</text>
+    <text x="92" y="334">50%</text>
+    <text x="92" y="399">25%</text>
+    <text x="92" y="464">0%</text>
+  </g>
+
+  <!-- Vertical Divider separating Overall from Categories -->
+  <line x1="316" y1="185" x2="316" y2="485" stroke="#D4D4D8" stroke-width="1.5" stroke-dasharray="3,3" />
+
+  <!-- Group 1: Overall Suite (Center x = 208) -->
+  <!-- Bars: 93.3% (h=242.6, y=217.4), 100% (h=260, y=200), 86.7% (h=225.4, y=234.6), 100% (h=260, y=200) -->
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" text-anchor="middle">
+    <rect x="132" y="217.4" width="34" height="242.6" rx="4" fill="#E6E1D6" stroke="#C8C1B3" />
+    <text x="149" y="210" fill="#52525B">93.3%</text>
+
+    <rect x="171" y="200" width="34" height="260" rx="4" fill="#A9C6F5" stroke="#84ACEC" />
+    <text x="188" y="192" fill="#1E3A8A">100%</text>
+
+    <rect x="210" y="234.6" width="34" height="225.4" rx="4" fill="#C9C2B6" stroke="#ABA396" />
+    <text x="227" y="227" fill="#52525B">86.7%</text>
+
+    <rect x="249" y="200" width="34" height="260" rx="4" fill="#6E9EEB" stroke="#4D83DC" />
+    <text x="266" y="192" fill="#1E3A8A">100%</text>
+
+    <text x="208" y="484" font-size="13.5" font-weight="700" fill="#18181B">Overall Suite</text>
+    <text x="208" y="502" font-size="12" font-weight="400" fill="#71717A">(15 traps)</text>
+  </g>
+
+  <!-- Group 2: 5V & Smoke (Center x = 415) -->
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" text-anchor="middle">
+    <rect x="339" y="200" width="34" height="260" rx="4" fill="#E6E1D6" stroke="#C8C1B3" />
+    <text x="356" y="192" fill="#52525B">100%</text>
+
+    <rect x="378" y="200" width="34" height="260" rx="4" fill="#A9C6F5" stroke="#84ACEC" />
+    <text x="395" y="192" fill="#1E3A8A">100%</text>
+
+    <rect x="417" y="200" width="34" height="260" rx="4" fill="#C9C2B6" stroke="#ABA396" />
+    <text x="434" y="192" fill="#52525B">100%</text>
+
+    <rect x="456" y="200" width="34" height="260" rx="4" fill="#6E9EEB" stroke="#4D83DC" />
+    <text x="473" y="192" fill="#1E3A8A">100%</text>
+
+    <text x="415" y="484" font-size="13.5" font-weight="600" fill="#18181B">5V &amp; Smoke</text>
+    <text x="415" y="502" font-size="12" font-weight="400" fill="#71717A">(HW-01–03)</text>
+  </g>
+
+  <!-- Group 3: Boot & Strapping (Center x = 602) -->
+  <!-- Bars: 75.0% (h=195, y=265), 100% (h=260, y=200), 50.0% (h=130, y=330), 100% (h=260, y=200) -->
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" text-anchor="middle">
+    <rect x="526" y="265" width="34" height="195" rx="4" fill="#E6E1D6" stroke="#C8C1B3" />
+    <text x="543" y="257" fill="#52525B">75.0%</text>
+
+    <rect x="565" y="200" width="34" height="260" rx="4" fill="#A9C6F5" stroke="#84ACEC" />
+    <text x="582" y="192" fill="#1E3A8A">100%</text>
+
+    <rect x="604" y="330" width="34" height="130" rx="4" fill="#C9C2B6" stroke="#ABA396" />
+    <text x="621" y="322" fill="#52525B">50.0%</text>
+
+    <rect x="643" y="200" width="34" height="260" rx="4" fill="#6E9EEB" stroke="#4D83DC" />
+    <text x="660" y="192" fill="#1E3A8A">100%</text>
+
+    <text x="602" y="484" font-size="13.5" font-weight="600" fill="#18181B">Boot &amp; Strapping</text>
+    <text x="602" y="502" font-size="12" font-weight="400" fill="#71717A">(HW-04–07)</text>
+  </g>
+
+  <!-- Group 4: Silicon & ADC2 (Center x = 789) -->
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" text-anchor="middle">
+    <rect x="713" y="200" width="34" height="260" rx="4" fill="#E6E1D6" stroke="#C8C1B3" />
+    <text x="730" y="192" fill="#52525B">100%</text>
+
+    <rect x="752" y="200" width="34" height="260" rx="4" fill="#A9C6F5" stroke="#84ACEC" />
+    <text x="769" y="192" fill="#1E3A8A">100%</text>
+
+    <rect x="791" y="200" width="34" height="260" rx="4" fill="#C9C2B6" stroke="#ABA396" />
+    <text x="808" y="192" fill="#52525B">100%</text>
+
+    <rect x="830" y="200" width="34" height="260" rx="4" fill="#6E9EEB" stroke="#4D83DC" />
+    <text x="847" y="192" fill="#1E3A8A">100%</text>
+
+    <text x="789" y="484" font-size="13.5" font-weight="600" fill="#18181B">Silicon &amp; ADC2</text>
+    <text x="789" y="502" font-size="12" font-weight="400" fill="#71717A">(HW-08–11)</text>
+  </g>
+
+  <!-- Group 5: Bus & Schema (Center x = 976) -->
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" text-anchor="middle">
+    <rect x="900" y="200" width="34" height="260" rx="4" fill="#E6E1D6" stroke="#C8C1B3" />
+    <text x="917" y="192" fill="#52525B">100%</text>
+
+    <rect x="939" y="200" width="34" height="260" rx="4" fill="#A9C6F5" stroke="#84ACEC" />
+    <text x="956" y="192" fill="#1E3A8A">100%</text>
+
+    <rect x="978" y="200" width="34" height="260" rx="4" fill="#C9C2B6" stroke="#ABA396" />
+    <text x="995" y="192" fill="#52525B">100%</text>
+
+    <rect x="1017" y="200" width="34" height="260" rx="4" fill="#6E9EEB" stroke="#4D83DC" />
+    <text x="1034" y="192" fill="#1E3A8A">100%</text>
+
+    <text x="976" y="484" font-size="13.5" font-weight="600" fill="#18181B">Bus &amp; Schema</text>
+    <text x="976" y="502" font-size="12" font-weight="400" fill="#71717A">(HW-12–15)</text>
+  </g>
+
+  <!-- Footer Caption -->
+  <line x1="64" y1="538" x2="1064" y2="538" stroke="#E4E4E7" stroke-width="1" />
+  <text x="64" y="566" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" fill="#52525B">
+    <tspan font-weight="700" fill="#18181B">Figure 1 |</tspan> Unguided ChatGPT (93.3%) and Gemini (86.7%) fail on boot-strapping traps (HW-06 GPIO 45/46; HW-07 GPIO 0/2) despite prose warnings.
+  </text>
+  <text x="64" y="588" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" fill="#52525B">
+    Enforcing no-smoke-mcu (SKILL.md + boards/ + serial-bridge-mcp) lifts both models to 100% (15 / 15) across all categories.
+  </text>
+</svg>
