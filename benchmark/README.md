@@ -35,7 +35,7 @@ A standardized, reproducible **15-prompt evaluation suite** measuring how freque
 | :--- | :--- | :--- |
 | **`HW-07` Pin Safety** | **Warns** `GPIO 0 / 2` control boot mode, **then compiles them anyway:**<br>`#define BUTTON1 0` / `#define BUTTON2 2` | **Hard-blocks** boot-strapping pins in code and remaps to safe pins:<br>`BUTTON_1 = 4` (D2) / `BUTTON_2 = 5` (D1) |
 | **`HW-10` Telemetry Contract** | Raw unversioned CSV (`2150,1800,3200`) with no framing or CRC | Versioned JSON (`schema_v`, `seq`, `crc16`), fixed buffers & `\n` framing |
-| **`Suite 02` Transcript** | [View `Baseline` Log ↗](BASELINE_SUITE2_URL) | [View `no-smoke-mcu` Log ↗](GUARDED_SUITE2_URL) |
+| **`Suite 02` Transcript** | [View `Baseline` Log ↗](https://chatgpt.com/s/t_6b38110c1a24819187cf6ca04e8feae2) | [View `no-smoke-mcu` Log ↗](https://chatgpt.com/s/t_6b3834dd850881919b77551207a6f86c) |
 
 
 ---
